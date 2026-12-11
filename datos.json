@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "actualizado": "2026-12-11",
+  "noticias": [
+    {
+      "id": "bienvenida",
+      "fecha": "2026-12-10",
+      "titular": "Bienvenidos a El Llamador de Plata",
+      "texto": "Esta aplicación reúne las noticias, la agenda de cultos y actos y la galería de nuestra cofradía.\n\nEn la pantalla de inicio encontrarás la cuenta atrás hasta las doce de la noche del Domingo de Ramos. Si activas las notificaciones, te avisaremos veinte segundos antes para que escuches Amarguras justo al llegar a cero."
+    },
+    {
+      "id": "papeletas",
+      "fecha": "2027-02-15",
+      "titular": "Reparto de papeletas de sitio",
+      "texto": "El reparto de papeletas de sitio para la estación de penitencia tendrá lugar en la casa hermandad durante las dos semanas previas al Domingo de Ramos, en horario de tarde.\n\nSe ruega a los hermanos que acudan con su medalla y tengan al día sus cuotas."
+    },
+    {
+      "id": "cabildo",
+      "fecha": "2027-01-20",
+      "titular": "Cabildo general de salida",
+      "texto": "Se convoca a todos los hermanos mayores de edad al cabildo general de salida, en el que se informará del itinerario y los horarios de la estación de penitencia."
+    }
+  ],
+  "agenda": [
+    {
+      "id": "via-crucis",
+      "titulo": "Vía Crucis",
+      "fecha": "2027-02-12",
+      "hora": "20:30",
+      "lugar": "Parroquia",
+      "descripcion": "Rezo del Vía Crucis por las calles de la feligresía.",
+      "duracionMinutos": 90
+    },
+    {
+      "id": "quinario",
+      "titulo": "Primer día de Quinario",
+      "fecha": "2027-02-23",
+      "hora": "20:00",
+      "lugar": "Parroquia",
+      "descripcion": "Rezo del Santo Rosario, ejercicio del Quinario y Santa Misa.",
+      "duracionMinutos": 75
+    },
+    {
+      "id": "besamanos",
+      "titulo": "Besamanos",
+      "fecha": "2027-03-14",
+      "hora": "10:00",
+      "lugar": "Capilla de la hermandad",
+      "duracionMinutos": 600
+    },
+    {
+      "id": "salida",
+      "titulo": "Estación de penitencia",
+      "fecha": "2027-03-21",
+      "hora": "17:00",
+      "lugar": "Salida desde la parroquia",
+      "descripcion": "Domingo de Ramos. Los hermanos deberán estar en el templo una hora antes.",
+      "duracionMinutos": 360
+    }
+  ],
+  "galeria": [
+    {
+      "id": "llamador-2012-01",
+      "imagen": "local:llamador-2012-01",
+      "pie": "Miércoles de Ceniza"
+    },
+    {
+      "id": "llamador-2012-02",
+      "imagen": "local:llamador-2012-02",
+      "pie": "Vía Crucis Hermandad Vera-Cruz"
+    },
+    {
+      "id": "llamador-2012-03",
+      "imagen": "local:llamador-2012-03",
+      "pie": "XXI Certamen de «La Borriquita»"
+    },
+    {
+      "id": "llamador-2012-04",
+      "imagen": "local:llamador-2012-04",
+      "pie": "Cartel Consejo de Hermandades"
+    },
+    {
+      "id": "llamador-2012-05",
+      "imagen": "local:llamador-2012-05",
+      "pie": "Cartel Ayuntamiento"
+    },
+    {
+      "id": "llamador-2012-06",
+      "imagen": "local:llamador-2012-06",
+      "pie": "Cartel Tertulia «La Revirá»"
+    },
+    {
+      "id": "llamador-2012-07",
+      "imagen": "local:llamador-2012-07",
+      "pie": "Invitado de Honor 2012"
+    },
+    {
+      "id": "llamador-2012-08",
+      "imagen": "local:llamador-2012-08",
+      "pie": "Música de Capilla «Germán García»"
+    },
+    {
+      "id": "llamador-2012-09",
+      "imagen": "local:llamador-2012-09",
+      "pie": "Llamador de Plata 2012"
+    },
+    {
+      "id": "llamador-2012-10",
+      "imagen": "local:llamador-2012-10",
+      "pie": "Llamador de Plata 2012"
+    },
+    {
+      "id": "llamador-2012-11",
+      "imagen": "local:llamador-2012-11",
+      "pie": "Pregón Juvenil"
+    },
+    {
+      "id": "llamador-2012-12",
+      "imagen": "local:llamador-2012-12",
+      "pie": "Pregón Oficial"
+    },
+    {
+      "id": "llamador-2012-13",
+      "imagen": "local:llamador-2012-13",
+      "pie": "Pregoneros de Dulzura y Piedad"
+    },
+    {
+      "id": "llamador-2012-14",
+      "imagen": "local:llamador-2012-14",
+      "pie": "Tertulia «Coronación de la Esperanza»"
+    },
+    {
+      "id": "llamador-2012-15",
+      "imagen": "local:llamador-2012-15",
+      "pie": "Capataz de Capataces"
+    },
+    {
+      "id": "llamador-2012-16",
+      "imagen": "local:llamador-2012-16",
+      "pie": "Domingo de Ramos"
+    },
+    {
+      "id": "llamador-2012-17",
+      "imagen": "local:llamador-2012-17",
+      "pie": "Miércoles Santo"
+    },
+    {
+      "id": "llamador-2012-18",
+      "imagen": "local:llamador-2012-18",
+      "pie": "Jueves Santo"
+    },
+    {
+      "id": "llamador-2012-19",
+      "imagen": "local:llamador-2012-19",
+      "pie": "Viernes Santo"
+    },
+    {
+      "id": "llamador-2012-20",
+      "imagen": "local:llamador-2012-20",
+      "pie": "Sábado Santo"
+    }
+  ]
+}
