@@ -41,6 +41,14 @@
   ],
   "agenda": [
     {
+      "id": "agenda-mxkvjyjc",
+      "titulo": "Inauguracion",
+      "fecha": "2026-12-12",
+      "hora": "10:00",
+      "lugar": "El Llamador",
+      "descripcion": "hola don pepito"
+    },
+    {
       "id": "via-crucis",
       "titulo": "Vía Crucis",
       "fecha": "2027-02-12",
