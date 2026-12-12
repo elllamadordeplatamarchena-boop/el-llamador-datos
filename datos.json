@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "actualizado": "2026-12-11",
+  "actualizado": "2026-12-12",
   "noticias": [
+    {
+      "id": "noticias-mxksu6ej",
+      "fecha": "2026-12-12",
+      "titular": "actualizacion app",
+      "texto": "https://expo.dev/artifacts/eas/hTRA7-difhxHUAmfNGxoHki2EkwXTXR8YyLudbVqku4.apk"
+    },
     {
       "id": "noticias-mxjko8zh",
       "fecha": "2026-12-11",
