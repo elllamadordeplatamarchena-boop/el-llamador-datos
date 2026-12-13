@@ -1,42 +1,19 @@
 {
   "version": 1,
-  "actualizado": "2026-12-12",
+  "actualizado": "2026-12-13",
   "noticias": [
+    {
+      "id": "noticias-mxm3oxzn",
+      "fecha": "2026-12-13",
+      "titular": "Javier González Labrador, designado pregonero juvenil",
+      "texto": "La Tertulia Cofrade El Llamador de Plata designa a Javier González Labrador como Pregonero Juvenil 2027",
+      "imagen": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/fotos/20261213-181058-835951304-1359001842721178-6609589303969.jpg"
+    },
     {
       "id": "noticias-mxksu6ej",
       "fecha": "2026-12-12",
       "titular": "actualizacion app",
       "texto": "https://expo.dev/artifacts/eas/hTRA7-difhxHUAmfNGxoHki2EkwXTXR8YyLudbVqku4.apk"
-    },
-    {
-      "id": "noticias-mxjko8zh",
-      "fecha": "2026-12-11",
-      "titular": "Llamador de Plata 2027",
-      "texto": "jxsjkhoxsjxs jhsxckjhsjkxhjs"
-    },
-    {
-      "id": "noticias-mxjkdtv6",
-      "fecha": "2026-12-11",
-      "titular": "Pregon Juvenil",
-      "texto": "mañana a las 10"
-    },
-    {
-      "id": "bienvenida",
-      "fecha": "2026-12-10",
-      "titular": "Bienvenidos a El Llamador de Plata",
-      "texto": "Esta aplicación reúne las noticias, la agenda de cultos y actos y la galería de nuestra cofradía.\n\nEn la pantalla de inicio encontrarás la cuenta atrás hasta las doce de la noche del Domingo de Ramos. Si activas las notificaciones, te avisaremos veinte segundos antes para que escuches Amarguras justo al llegar a cero."
-    },
-    {
-      "id": "papeletas",
-      "fecha": "2027-02-15",
-      "titular": "Reparto de papeletas de sitio",
-      "texto": "El reparto de papeletas de sitio para la estación de penitencia tendrá lugar en la casa hermandad durante las dos semanas previas al Domingo de Ramos, en horario de tarde.\n\nSe ruega a los hermanos que acudan con su medalla y tengan al día sus cuotas."
-    },
-    {
-      "id": "cabildo",
-      "fecha": "2027-01-20",
-      "titular": "Cabildo general de salida",
-      "texto": "Se convoca a todos los hermanos mayores de edad al cabildo general de salida, en el que se informará del itinerario y los horarios de la estación de penitencia."
     }
   ],
   "agenda": [
