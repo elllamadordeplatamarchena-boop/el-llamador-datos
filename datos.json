@@ -3,6 +3,13 @@
   "actualizado": "2026-12-13",
   "noticias": [
     {
+      "id": "noticias-mxm3td6g",
+      "fecha": "2026-12-13",
+      "titular": "Miguel Díaz Martín, designado Llamador de plata",
+      "texto": "La Tertulia Cofrade «El Llamador de Plata» ha anunciado que el galardón Llamador de Plata 2027 ha recaído en D. Miguel Díaz Martín, en reconocimiento a su constante labor, entrega y colaboración con las hermandades de Marchena.",
+      "imagen": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/fotos/20261213-181446-835951304-1359001842721178-6609589303969.jpg"
+    },
+    {
       "id": "noticias-mxm3oxzn",
       "fecha": "2026-12-13",
       "titular": "Javier González Labrador, designado pregonero juvenil",
@@ -61,21 +68,5 @@
       "duracionMinutos": 360
     }
   ],
-  "galeria": [
-    {
-      "id": "galeria-mxjkp7ad",
-      "imagen": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/fotos/20261211-234404-whatsapp-image-2026-04-15-at-13-22-38.jpg",
-      "pie": ""
-    },
-    {
-      "id": "galeria-mxjki1i4",
-      "imagen": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/fotos/20261211-233830-padre-pio-young-jpg.jpg",
-      "pie": ""
-    },
-    {
-      "id": "galeria-mxiwcp2q",
-      "imagen": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/fotos/20261211-122230-rosario.jpg",
-      "pie": ""
-    }
-  ]
+  "galeria": []
 }
