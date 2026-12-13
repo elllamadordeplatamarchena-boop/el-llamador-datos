@@ -24,5 +24,16 @@
     }
   ],
   "agenda": [],
-  "galeria": []
+  "galeria": [
+    {
+      "id": "galeria-mxm3yu9u",
+      "imagen": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/fotos/20261213-181902-906884221-41368676096064604-703036707957.jpg",
+      "pie": ""
+    },
+    {
+      "id": "galeria-mxm3ydab",
+      "imagen": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/fotos/20261213-181834-835951304-1359001842721178-6609589303969.jpg",
+      "pie": ""
+    }
+  ]
 }
