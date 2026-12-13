@@ -23,50 +23,6 @@
       "texto": "https://expo.dev/artifacts/eas/hTRA7-difhxHUAmfNGxoHki2EkwXTXR8YyLudbVqku4.apk"
     }
   ],
-  "agenda": [
-    {
-      "id": "agenda-mxkvjyjc",
-      "titulo": "Inauguracion",
-      "fecha": "2026-12-12",
-      "hora": "10:00",
-      "lugar": "El Llamador",
-      "descripcion": "hola don pepito"
-    },
-    {
-      "id": "via-crucis",
-      "titulo": "Vía Crucis",
-      "fecha": "2027-02-12",
-      "hora": "20:30",
-      "lugar": "Parroquia",
-      "descripcion": "Rezo del Vía Crucis por las calles de la feligresía.",
-      "duracionMinutos": 90
-    },
-    {
-      "id": "quinario",
-      "titulo": "Primer día de Quinario",
-      "fecha": "2027-02-23",
-      "hora": "20:00",
-      "lugar": "Parroquia",
-      "descripcion": "Rezo del Santo Rosario, ejercicio del Quinario y Santa Misa.",
-      "duracionMinutos": 75
-    },
-    {
-      "id": "besamanos",
-      "titulo": "Besamanos",
-      "fecha": "2027-03-14",
-      "hora": "10:00",
-      "lugar": "Capilla de la hermandad",
-      "duracionMinutos": 600
-    },
-    {
-      "id": "salida",
-      "titulo": "Estación de penitencia",
-      "fecha": "2027-03-21",
-      "hora": "17:00",
-      "lugar": "Salida desde la parroquia",
-      "descripcion": "Domingo de Ramos. Los hermanos deberán estar en el templo una hora antes.",
-      "duracionMinutos": 360
-    }
-  ],
+  "agenda": [],
   "galeria": []
 }
