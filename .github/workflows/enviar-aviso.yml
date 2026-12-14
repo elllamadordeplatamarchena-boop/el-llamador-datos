@@ -10,10 +10,6 @@ on:
 permissions:
   contents: read
 
-concurrency:
-  group: enviar-aviso
-  cancel-in-progress: false
-
 jobs:
   enviar:
     runs-on: ubuntu-latest
