@@ -1,0 +1,29 @@
+# Va en el repositorio de datos como .github/workflows/enviar-aviso.yml.
+# Cuando Herramientas escribe aviso.json, manda el aviso a todos los móviles.
+name: Enviar aviso a los móviles
+
+on:
+  push:
+    branches: [main]
+    paths: [aviso.json]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: enviar-aviso
+  cancel-in-progress: false
+
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Enviar a Firebase
+        run: node .github/enviar-aviso.mjs aviso.json
+        env:
+          FIREBASE_CUENTA: ${{ secrets.FIREBASE_CUENTA }}
