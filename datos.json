@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-13",
+  "actualizado": "2026-12-14",
   "noticias": [
     {
       "id": "noticias-mxm3td6g",
@@ -15,12 +15,6 @@
       "titular": "Javier González Labrador, designado pregonero juvenil",
       "texto": "La Tertulia Cofrade El Llamador de Plata designa a Javier González Labrador como Pregonero Juvenil 2027",
       "imagen": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/fotos/20261213-181737-835951304-1359001842721178-6609589303969.jpg"
-    },
-    {
-      "id": "noticias-mxksu6ej",
-      "fecha": "2026-12-12",
-      "titular": "actualizacion app",
-      "texto": "https://expo.dev/artifacts/eas/hTRA7-difhxHUAmfNGxoHki2EkwXTXR8YyLudbVqku4.apk"
     }
   ],
   "agenda": [],
