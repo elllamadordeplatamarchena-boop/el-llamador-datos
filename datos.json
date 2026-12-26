@@ -1951,7 +1951,7 @@
       "pie": ""
     }
   ],
-  "publicado": 1798317911493,
+  "publicado": 1798323471525,
   "hermandades": [
     {
       "id": "merced",
@@ -5418,5 +5418,25 @@
     "anio": 2027,
     "verDesde": "2026-12-26",
     "verHasta": "2027-04-04"
+  },
+  "publicidad": {
+    "cadaBotones": 3,
+    "tope": 2,
+    "anuncios": [
+      {
+        "id": "anuncio-terranex",
+        "nombre": "TerraNex Agroservicios",
+        "imagen": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/publicidad/terranex.jpg",
+        "desde": "2026-12-26",
+        "hasta": "2027-03-28",
+        "prioridad": 2,
+        "orden": 1,
+        "activo": true,
+        "enlace": {
+          "tipo": "instagram",
+          "valor": "terranexagro"
+        }
+      }
+    ]
   }
 }
