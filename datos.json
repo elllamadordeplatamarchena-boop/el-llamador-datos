@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-26",
   "noticias": [
     {
       "id": "noticias-mxm3td6g",
@@ -17,7 +17,193 @@
       "imagen": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/fotos/20261213-181737-835951304-1359001842721178-6609589303969.jpg"
     }
   ],
-  "agenda": [],
+  "agenda": [
+    {
+      "id": "cofrade-2027-cartel",
+      "titulo": "Presentación del cartel de El Llamador",
+      "fecha": "2027-02-10",
+      "hora": "21:00",
+      "lugar": "Taberna Cofrade El Llamador"
+    },
+    {
+      "id": "cofrade-2027-vc-vera-cruz",
+      "titulo": "Vía crucis del Señor de la Vera Cruz",
+      "fecha": "2027-02-12",
+      "hora": "21:00",
+      "lugar": "Capilla de la Vera Cruz",
+      "hermandad": "vera-cruz",
+      "porConfirmar": true
+    },
+    {
+      "id": "cofrade-2027-vc-peligros",
+      "titulo": "Vía crucis del Cristo de los Peligros",
+      "fecha": "2027-02-23",
+      "hora": "20:30",
+      "lugar": "San Juan",
+      "colores": [
+        "#9A9388"
+      ],
+      "porConfirmar": true
+    },
+    {
+      "id": "cofrade-2027-vc-humildad",
+      "titulo": "Vía crucis del Señor de la Humildad",
+      "fecha": "2027-02-26",
+      "hora": "20:00",
+      "lugar": "Santa Clara",
+      "hermandad": "humildad",
+      "porConfirmar": true
+    },
+    {
+      "id": "cofrade-2027-pregon-juvenil",
+      "titulo": "Pregón Juvenil y entrega del Llamador de Plata",
+      "fecha": "2027-03-07",
+      "hora": "12:30",
+      "lugar": "Sala Carrera",
+      "descripcion": "Pregonero juvenil: Javier González Labrador.\nLlamador de Plata 2027: Miguel Díaz Martín.",
+      "porConfirmar": true
+    },
+    {
+      "id": "cofrade-2027-vc-yacente",
+      "titulo": "Vía crucis del Cristo Yacente",
+      "fecha": "2027-03-12",
+      "hora": "21:00",
+      "lugar": "Santa María",
+      "hermandad": "soledad",
+      "porConfirmar": true
+    },
+    {
+      "id": "cofrade-2027-pregon",
+      "titulo": "Pregón oficial de la Semana Santa",
+      "fecha": "2027-03-14",
+      "hora": "12:30",
+      "lugar": "San Juan",
+      "descripcion": "Pregonero: Jorge del Pino Núñez.",
+      "colores": [
+        "#9A9388"
+      ],
+      "porConfirmar": true
+    },
+    {
+      "id": "cofrade-2027-vc-providencia",
+      "titulo": "Vía crucis del Cristo de la Providencia",
+      "fecha": "2027-03-17",
+      "hora": "20:30",
+      "lugar": "Santa Isabel",
+      "colores": [
+        "#9A9388"
+      ],
+      "porConfirmar": true
+    },
+    {
+      "id": "cofrade-2027-vc-dolores",
+      "titulo": "Vía crucis de la Vera Cruz",
+      "fecha": "2027-03-19",
+      "hora": "21:30",
+      "lugar": "Por confirmar",
+      "hermandad": "vera-cruz",
+      "porConfirmar": true
+    },
+    {
+      "id": "cofrade-2027-vc-salud",
+      "titulo": "Vía crucis del Señor de la Salud",
+      "fecha": "2027-03-20",
+      "hora": "21:15",
+      "lugar": "San Agustín",
+      "hermandad": "merced",
+      "porConfirmar": true
+    },
+    {
+      "id": "cofrade-2027-salida-caridad",
+      "titulo": "Santa Caridad",
+      "fecha": "2027-03-21",
+      "hora": "13:00",
+      "lugar": "San Juan",
+      "descripcion": "Procesión de los Huesos.",
+      "duracionMinutos": 90,
+      "hermandad": "caridad",
+      "salida": true,
+      "porConfirmar": true
+    },
+    {
+      "id": "cofrade-2027-salida-borriquita",
+      "titulo": "Borriquita",
+      "fecha": "2027-03-21",
+      "hora": "17:00",
+      "lugar": "San Agustín",
+      "duracionMinutos": 270,
+      "hermandad": "borriquita",
+      "salida": true,
+      "porConfirmar": true
+    },
+    {
+      "id": "cofrade-2027-salida-humildad",
+      "titulo": "Humildad",
+      "fecha": "2027-03-24",
+      "hora": "20:00",
+      "lugar": "Santa Clara",
+      "duracionMinutos": 270,
+      "hermandad": "humildad",
+      "salida": true,
+      "porConfirmar": true
+    },
+    {
+      "id": "cofrade-2027-salida-dulce-nombre",
+      "titulo": "Dulce Nombre",
+      "fecha": "2027-03-25",
+      "hora": "19:30",
+      "lugar": "San Sebastián",
+      "duracionMinutos": 255,
+      "hermandad": "dulce-nombre",
+      "salida": true,
+      "porConfirmar": true
+    },
+    {
+      "id": "cofrade-2027-salida-vera-cruz",
+      "titulo": "Vera Cruz",
+      "fecha": "2027-03-25",
+      "hora": "22:00",
+      "lugar": "Capilla de la Vera Cruz",
+      "duracionMinutos": 225,
+      "hermandad": "vera-cruz",
+      "salida": true,
+      "porConfirmar": true
+    },
+    {
+      "id": "cofrade-2027-salida-jesus-nazareno",
+      "titulo": "Jesús Nazareno",
+      "fecha": "2027-03-26",
+      "hora": "06:00",
+      "lugar": "San Miguel",
+      "descripcion": "Prendimiento en la Plaza Alvarado y Mandato en la Plaza Ducal.",
+      "duracionMinutos": 480,
+      "hermandad": "jesus-nazareno",
+      "salida": true,
+      "porConfirmar": true
+    },
+    {
+      "id": "cofrade-2027-salida-cristo-san-pedro",
+      "titulo": "Cristo de San Pedro",
+      "fecha": "2027-03-26",
+      "hora": "20:30",
+      "lugar": "San Pedro Mártir",
+      "duracionMinutos": 195,
+      "hermandad": "cristo-san-pedro",
+      "salida": true,
+      "porConfirmar": true
+    },
+    {
+      "id": "cofrade-2027-salida-soledad",
+      "titulo": "Santo Entierro y Soledad",
+      "fecha": "2027-03-27",
+      "hora": "18:30",
+      "lugar": "Santa María",
+      "duracionMinutos": 510,
+      "hermandad": "soledad",
+      "salida": true,
+      "porConfirmar": true
+    }
+  ],
   "galeria": [
     {
       "id": "galeria-mxm3yu9u",
@@ -29,5 +215,3473 @@
       "imagen": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/fotos/20261213-181834-835951304-1359001842721178-6609589303969.jpg",
       "pie": ""
     }
-  ]
+  ],
+  "hermandades": [
+    {
+      "id": "merced",
+      "nombre": "La Merced",
+      "nombreCompleto": "Asociación Parroquial de la Merced",
+      "colores": [
+        "#9A9388"
+      ],
+      "escudo": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/escudos/merced-2027.png"
+    },
+    {
+      "id": "caridad",
+      "nombre": "Santa Caridad",
+      "nombreCompleto": "Santa Caridad",
+      "colores": [
+        "#111111",
+        "#2F6FC4"
+      ],
+      "escudo": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/escudos/caridad-2027.png",
+      "recorrido": {
+        "puntos": [
+          [
+            37.332024,
+            -5.416607
+          ],
+          [
+            37.33176,
+            -5.416479
+          ],
+          [
+            37.331535,
+            -5.41631
+          ],
+          [
+            37.331322,
+            -5.416072
+          ],
+          [
+            37.331249,
+            -5.415963
+          ],
+          [
+            37.331218,
+            -5.415831
+          ],
+          [
+            37.331168,
+            -5.41552
+          ],
+          [
+            37.331144,
+            -5.415328
+          ],
+          [
+            37.331111,
+            -5.415097
+          ],
+          [
+            37.330964,
+            -5.414629
+          ],
+          [
+            37.330916,
+            -5.414656
+          ],
+          [
+            37.3303,
+            -5.414979
+          ],
+          [
+            37.330204,
+            -5.415029
+          ],
+          [
+            37.329931,
+            -5.415221
+          ],
+          [
+            37.329507,
+            -5.415527
+          ],
+          [
+            37.329256,
+            -5.415744
+          ],
+          [
+            37.329117,
+            -5.415577
+          ],
+          [
+            37.329067,
+            -5.415527
+          ],
+          [
+            37.328789,
+            -5.41524
+          ],
+          [
+            37.328532,
+            -5.414976
+          ],
+          [
+            37.328489,
+            -5.414932
+          ],
+          [
+            37.32842,
+            -5.414861
+          ],
+          [
+            37.328244,
+            -5.41468
+          ],
+          [
+            37.327765,
+            -5.415178
+          ],
+          [
+            37.327522,
+            -5.415474
+          ],
+          [
+            37.327364,
+            -5.415709
+          ],
+          [
+            37.327261,
+            -5.415891
+          ],
+          [
+            37.327131,
+            -5.416122
+          ],
+          [
+            37.327211,
+            -5.416144
+          ],
+          [
+            37.32728,
+            -5.416164
+          ],
+          [
+            37.327447,
+            -5.41621
+          ],
+          [
+            37.327534,
+            -5.416249
+          ],
+          [
+            37.327678,
+            -5.416314
+          ],
+          [
+            37.327887,
+            -5.415937
+          ],
+          [
+            37.328126,
+            -5.415565
+          ],
+          [
+            37.328119,
+            -5.415558
+          ]
+        ],
+        "horas": [
+          {
+            "hora": "13:00",
+            "texto": "San Juan",
+            "punto": [
+              37.332024,
+              -5.416607
+            ],
+            "caja": [
+              62,
+              -26
+            ]
+          },
+          {
+            "hora": "14:30",
+            "texto": "San Sebastián",
+            "punto": [
+              37.328119,
+              -5.415558
+            ],
+            "caja": [
+              -214,
+              -43
+            ]
+          }
+        ],
+        "calles": [
+          {
+            "texto": "Padre Marchena",
+            "punto": [
+              37.331065,
+              -5.415959
+            ],
+            "giro": 16
+          },
+          {
+            "texto": "San Francisco",
+            "punto": [
+              37.330307,
+              -5.41517
+            ],
+            "giro": 293
+          },
+          {
+            "texto": "Orgaz (O. Salvador Barrera)",
+            "punto": [
+              37.327309,
+              -5.415449
+            ],
+            "giro": 320
+          },
+          {
+            "texto": "Santa Clara",
+            "punto": [
+              37.327326,
+              -5.416402
+            ],
+            "giro": 78
+          },
+          {
+            "texto": "Menéndez Pelayo",
+            "punto": [
+              37.32787,
+              -5.415612
+            ],
+            "giro": -39
+          }
+        ]
+      }
+    },
+    {
+      "id": "borriquita",
+      "nombre": "Borriquita",
+      "nombreCompleto": "Real Hermandad Mercedaria de Nuestro Padre Jesús de la Paz y María Santísima de la Palma",
+      "colores": [
+        "#E0342B"
+      ],
+      "escudo": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/escudos/borriquita-2027.png",
+      "senor": {
+        "nombre": "Nuestro Padre Jesús de la Paz"
+      },
+      "virgen": {
+        "nombre": "María Santísima de la Palma"
+      },
+      "pasos": [
+        {
+          "nombre": "Jesús de la Paz",
+          "musica": "Cornetas y Tambores María Santísima de la Palma"
+        },
+        {
+          "nombre": "Virgen de la Palma",
+          "musica": "Banda de Música Villa de Marchena"
+        }
+      ],
+      "nota": "En 2026 hizo un tramo sin música en la calle Cruz, para las personas sensibles al ruido.",
+      "recorrido": {
+        "puntos": [
+          [
+            37.328845,
+            -5.418381
+          ],
+          [
+            37.328784,
+            -5.418437
+          ],
+          [
+            37.328454,
+            -5.418781
+          ],
+          [
+            37.328346,
+            -5.419378
+          ],
+          [
+            37.328242,
+            -5.419966
+          ],
+          [
+            37.32818,
+            -5.420355
+          ],
+          [
+            37.328161,
+            -5.420503
+          ],
+          [
+            37.327116,
+            -5.420165
+          ],
+          [
+            37.326631,
+            -5.419984
+          ],
+          [
+            37.326363,
+            -5.419799
+          ],
+          [
+            37.326109,
+            -5.419395
+          ],
+          [
+            37.325868,
+            -5.418628
+          ],
+          [
+            37.325847,
+            -5.418562
+          ],
+          [
+            37.325732,
+            -5.418208
+          ],
+          [
+            37.325974,
+            -5.418014
+          ],
+          [
+            37.326211,
+            -5.417814
+          ],
+          [
+            37.326318,
+            -5.417735
+          ],
+          [
+            37.326388,
+            -5.417697
+          ],
+          [
+            37.326522,
+            -5.417672
+          ],
+          [
+            37.326649,
+            -5.417662
+          ],
+          [
+            37.326738,
+            -5.417668
+          ],
+          [
+            37.326824,
+            -5.417657
+          ],
+          [
+            37.326997,
+            -5.41762
+          ],
+          [
+            37.327147,
+            -5.417543
+          ],
+          [
+            37.327503,
+            -5.417286
+          ],
+          [
+            37.328137,
+            -5.41679
+          ],
+          [
+            37.328057,
+            -5.416573
+          ],
+          [
+            37.328001,
+            -5.416509
+          ],
+          [
+            37.327942,
+            -5.416451
+          ],
+          [
+            37.327978,
+            -5.416404
+          ],
+          [
+            37.328199,
+            -5.416217
+          ],
+          [
+            37.328534,
+            -5.415973
+          ],
+          [
+            37.328575,
+            -5.415954
+          ],
+          [
+            37.329053,
+            -5.41566
+          ],
+          [
+            37.329117,
+            -5.415577
+          ],
+          [
+            37.329067,
+            -5.415527
+          ],
+          [
+            37.328789,
+            -5.41524
+          ],
+          [
+            37.328532,
+            -5.414976
+          ],
+          [
+            37.328489,
+            -5.414932
+          ],
+          [
+            37.32842,
+            -5.414861
+          ],
+          [
+            37.328244,
+            -5.41468
+          ],
+          [
+            37.327765,
+            -5.415178
+          ],
+          [
+            37.327522,
+            -5.415474
+          ],
+          [
+            37.327364,
+            -5.415709
+          ],
+          [
+            37.327261,
+            -5.415891
+          ],
+          [
+            37.327131,
+            -5.416122
+          ],
+          [
+            37.327211,
+            -5.416144
+          ],
+          [
+            37.32728,
+            -5.416164
+          ],
+          [
+            37.327447,
+            -5.41621
+          ],
+          [
+            37.327534,
+            -5.416249
+          ],
+          [
+            37.327678,
+            -5.416314
+          ],
+          [
+            37.327942,
+            -5.416451
+          ],
+          [
+            37.328001,
+            -5.416509
+          ],
+          [
+            37.328057,
+            -5.416573
+          ],
+          [
+            37.328137,
+            -5.41679
+          ],
+          [
+            37.328228,
+            -5.417078
+          ],
+          [
+            37.32825,
+            -5.417187
+          ],
+          [
+            37.328265,
+            -5.417237
+          ],
+          [
+            37.328377,
+            -5.417623
+          ],
+          [
+            37.328495,
+            -5.418159
+          ],
+          [
+            37.328518,
+            -5.41834
+          ],
+          [
+            37.328454,
+            -5.418781
+          ],
+          [
+            37.328784,
+            -5.418437
+          ],
+          [
+            37.328845,
+            -5.418381
+          ]
+        ],
+        "horas": [
+          {
+            "hora": "17:00 y 21:30",
+            "texto": "San Agustín",
+            "punto": [
+              37.328845,
+              -5.418381
+            ],
+            "caja": [
+              62,
+              -26
+            ]
+          },
+          {
+            "hora": "18:00",
+            "texto": "Calle Cruz",
+            "punto": [
+              37.326631,
+              -5.419984
+            ],
+            "caja": [
+              62,
+              -26
+            ]
+          },
+          {
+            "hora": "19:00",
+            "texto": "Méndez Núñez",
+            "punto": [
+              37.326522,
+              -5.417672
+            ],
+            "caja": [
+              62,
+              -26
+            ]
+          },
+          {
+            "hora": "20:00",
+            "texto": "Orgaz",
+            "punto": [
+              37.327364,
+              -5.415709
+            ],
+            "caja": [
+              62,
+              -26
+            ]
+          },
+          {
+            "hora": "21:00",
+            "texto": "Calle Sevilla",
+            "punto": [
+              37.328228,
+              -5.417078
+            ],
+            "caja": [
+              -198,
+              44
+            ]
+          }
+        ],
+        "calles": [
+          {
+            "texto": "Sevilla",
+            "punto": [
+              37.328469,
+              -5.419721
+            ],
+            "giro": 348
+          },
+          {
+            "texto": "Cruz",
+            "punto": [
+              37.326063,
+              -5.419769
+            ],
+            "giro": 38
+          },
+          {
+            "texto": "San Pedro",
+            "punto": [
+              37.328255,
+              -5.415855
+            ],
+            "giro": -60
+          },
+          {
+            "texto": "San Sebastián",
+            "punto": [
+              37.328774,
+              -5.414933
+            ],
+            "giro": 51
+          },
+          {
+            "texto": "Orgaz (O. Salvador Barrera)",
+            "punto": [
+              37.327504,
+              -5.415971
+            ],
+            "giro": 325
+          }
+        ]
+      }
+    },
+    {
+      "id": "humildad",
+      "nombre": "Humildad",
+      "nombreCompleto": "Hermandad de Nuestro Padre y Señor de la Humildad y Paciencia y Nuestra Señora de los Dolores",
+      "colores": [
+        "#8E1B3B"
+      ],
+      "escudo": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/escudos/humildad-2027.png",
+      "senor": {
+        "nombre": "Nuestro Padre y Señor de la Humildad y Paciencia"
+      },
+      "virgen": {
+        "nombre": "Nuestra Señora de los Dolores"
+      },
+      "pasos": [
+        {
+          "nombre": "Señor de la Humildad",
+          "musica": "A. M. Arroquia Martínez, de Jódar"
+        },
+        {
+          "nombre": "Virgen de los Dolores",
+          "musica": "A. M. Álvarez Quintero, de Utrera"
+        }
+      ],
+      "recorrido": {
+        "puntos": [
+          [
+            37.326858,
+            -5.416046
+          ],
+          [
+            37.326305,
+            -5.415969
+          ],
+          [
+            37.325787,
+            -5.415897
+          ],
+          [
+            37.325169,
+            -5.415801
+          ],
+          [
+            37.324667,
+            -5.415691
+          ],
+          [
+            37.324721,
+            -5.415503
+          ],
+          [
+            37.324896,
+            -5.415153
+          ],
+          [
+            37.32505,
+            -5.414864
+          ],
+          [
+            37.325109,
+            -5.41477
+          ],
+          [
+            37.32544,
+            -5.414231
+          ],
+          [
+            37.325722,
+            -5.413883
+          ],
+          [
+            37.325875,
+            -5.413732
+          ],
+          [
+            37.325958,
+            -5.413639
+          ],
+          [
+            37.326071,
+            -5.413424
+          ],
+          [
+            37.326368,
+            -5.412785
+          ],
+          [
+            37.326689,
+            -5.41305
+          ],
+          [
+            37.326886,
+            -5.413236
+          ],
+          [
+            37.327826,
+            -5.414251
+          ],
+          [
+            37.32789,
+            -5.414317
+          ],
+          [
+            37.328244,
+            -5.41468
+          ],
+          [
+            37.32842,
+            -5.414861
+          ],
+          [
+            37.328489,
+            -5.414932
+          ],
+          [
+            37.328532,
+            -5.414976
+          ],
+          [
+            37.328789,
+            -5.41524
+          ],
+          [
+            37.329067,
+            -5.415527
+          ],
+          [
+            37.329117,
+            -5.415577
+          ],
+          [
+            37.329256,
+            -5.415744
+          ],
+          [
+            37.329507,
+            -5.415527
+          ],
+          [
+            37.329931,
+            -5.415221
+          ],
+          [
+            37.330204,
+            -5.415029
+          ],
+          [
+            37.3303,
+            -5.414979
+          ],
+          [
+            37.330916,
+            -5.414656
+          ],
+          [
+            37.330964,
+            -5.414629
+          ],
+          [
+            37.331454,
+            -5.4142
+          ],
+          [
+            37.331353,
+            -5.414047
+          ],
+          [
+            37.33111,
+            -5.413679
+          ],
+          [
+            37.330953,
+            -5.413326
+          ],
+          [
+            37.330846,
+            -5.413038
+          ],
+          [
+            37.330742,
+            -5.413074
+          ],
+          [
+            37.330635,
+            -5.413213
+          ],
+          [
+            37.330487,
+            -5.413405
+          ],
+          [
+            37.329939,
+            -5.414158
+          ],
+          [
+            37.329708,
+            -5.414534
+          ],
+          [
+            37.329424,
+            -5.414994
+          ],
+          [
+            37.329151,
+            -5.415512
+          ],
+          [
+            37.329117,
+            -5.415577
+          ],
+          [
+            37.329067,
+            -5.415527
+          ],
+          [
+            37.328789,
+            -5.41524
+          ],
+          [
+            37.328532,
+            -5.414976
+          ],
+          [
+            37.328489,
+            -5.414932
+          ],
+          [
+            37.32842,
+            -5.414861
+          ],
+          [
+            37.328244,
+            -5.41468
+          ],
+          [
+            37.32842,
+            -5.414861
+          ],
+          [
+            37.328489,
+            -5.414932
+          ],
+          [
+            37.328451,
+            -5.414999
+          ],
+          [
+            37.328126,
+            -5.415565
+          ],
+          [
+            37.328119,
+            -5.415558
+          ],
+          [
+            37.328126,
+            -5.415565
+          ],
+          [
+            37.327887,
+            -5.415937
+          ],
+          [
+            37.327678,
+            -5.416314
+          ],
+          [
+            37.327534,
+            -5.416249
+          ],
+          [
+            37.327447,
+            -5.41621
+          ],
+          [
+            37.32728,
+            -5.416164
+          ],
+          [
+            37.327211,
+            -5.416144
+          ],
+          [
+            37.327131,
+            -5.416122
+          ],
+          [
+            37.326858,
+            -5.416046
+          ]
+        ],
+        "horas": [
+          {
+            "hora": "20:00 y 00:30",
+            "texto": "Santa Clara",
+            "punto": [
+              37.326858,
+              -5.416046
+            ],
+            "caja": [
+              62,
+              -26
+            ]
+          },
+          {
+            "hora": "21:00",
+            "texto": "Niño de Marchena",
+            "punto": [
+              37.32544,
+              -5.414231
+            ],
+            "caja": [
+              62,
+              -26
+            ]
+          },
+          {
+            "hora": "22:00",
+            "texto": "San Francisco",
+            "punto": [
+              37.330204,
+              -5.415029
+            ],
+            "caja": [
+              -214,
+              -10
+            ]
+          },
+          {
+            "hora": "23:00",
+            "texto": "Cantillos",
+            "punto": [
+              37.329117,
+              -5.415577
+            ],
+            "caja": [
+              -145,
+              54
+            ]
+          }
+        ],
+        "calles": [
+          {
+            "texto": "San Sebastián",
+            "punto": [
+              37.328496,
+              -5.414519
+            ],
+            "giro": 51
+          },
+          {
+            "texto": "Carrera",
+            "punto": [
+              37.331384,
+              -5.413705
+            ],
+            "giro": 40
+          },
+          {
+            "texto": "Las Torres",
+            "punto": [
+              37.330359,
+              -5.41395
+            ],
+            "giro": 318
+          },
+          {
+            "texto": "Menéndez Pelayo",
+            "punto": [
+              37.327945,
+              -5.416267
+            ],
+            "giro": 325
+          }
+        ]
+      }
+    },
+    {
+      "id": "dulce-nombre",
+      "nombre": "Dulce Nombre",
+      "nombreCompleto": "Pontificia y Real Hermandad Sacramental y Cofradía de Nazarenos del Dulce Nombre de Jesús, María Santísima de la Piedad y San Juan Evangelista",
+      "colores": [
+        "#E3CFA4",
+        "#8E1B3B"
+      ],
+      "escudo": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/escudos/dulce-nombre-2027.png",
+      "senor": {
+        "nombre": "Dulce Nombre de Jesús"
+      },
+      "virgen": {
+        "nombre": "María Santísima de la Piedad"
+      },
+      "pasos": [
+        {
+          "nombre": "Dulce Nombre de Jesús",
+          "musica": "Agrupación Musical Dulce Nombre de Jesús"
+        },
+        {
+          "nombre": "Virgen de la Piedad",
+          "musica": "Banda María Santísima de la Esperanza, de Córdoba"
+        }
+      ],
+      "recorrido": {
+        "puntos": [
+          [
+            37.328119,
+            -5.415558
+          ],
+          [
+            37.328126,
+            -5.415565
+          ],
+          [
+            37.328451,
+            -5.414999
+          ],
+          [
+            37.328489,
+            -5.414932
+          ],
+          [
+            37.32842,
+            -5.414861
+          ],
+          [
+            37.328244,
+            -5.41468
+          ],
+          [
+            37.327765,
+            -5.415178
+          ],
+          [
+            37.327522,
+            -5.415474
+          ],
+          [
+            37.327364,
+            -5.415709
+          ],
+          [
+            37.327261,
+            -5.415891
+          ],
+          [
+            37.327131,
+            -5.416122
+          ],
+          [
+            37.326858,
+            -5.416046
+          ],
+          [
+            37.326305,
+            -5.415969
+          ],
+          [
+            37.325787,
+            -5.415897
+          ],
+          [
+            37.325169,
+            -5.415801
+          ],
+          [
+            37.324667,
+            -5.415691
+          ],
+          [
+            37.324721,
+            -5.415503
+          ],
+          [
+            37.324896,
+            -5.415153
+          ],
+          [
+            37.32505,
+            -5.414864
+          ],
+          [
+            37.325109,
+            -5.41477
+          ],
+          [
+            37.32544,
+            -5.414231
+          ],
+          [
+            37.325722,
+            -5.413883
+          ],
+          [
+            37.325875,
+            -5.413732
+          ],
+          [
+            37.325958,
+            -5.413639
+          ],
+          [
+            37.326071,
+            -5.413424
+          ],
+          [
+            37.326368,
+            -5.412785
+          ],
+          [
+            37.326689,
+            -5.41305
+          ],
+          [
+            37.326886,
+            -5.413236
+          ],
+          [
+            37.327826,
+            -5.414251
+          ],
+          [
+            37.32789,
+            -5.414317
+          ],
+          [
+            37.328244,
+            -5.41468
+          ],
+          [
+            37.32842,
+            -5.414861
+          ],
+          [
+            37.328489,
+            -5.414932
+          ],
+          [
+            37.328532,
+            -5.414976
+          ],
+          [
+            37.328789,
+            -5.41524
+          ],
+          [
+            37.329012,
+            -5.414814
+          ],
+          [
+            37.329195,
+            -5.414501
+          ],
+          [
+            37.329376,
+            -5.414241
+          ],
+          [
+            37.3295,
+            -5.414043
+          ],
+          [
+            37.329636,
+            -5.413878
+          ],
+          [
+            37.329866,
+            -5.413684
+          ],
+          [
+            37.330142,
+            -5.41351
+          ],
+          [
+            37.330165,
+            -5.413483
+          ],
+          [
+            37.330533,
+            -5.41306
+          ],
+          [
+            37.330635,
+            -5.413213
+          ],
+          [
+            37.330742,
+            -5.413074
+          ],
+          [
+            37.330846,
+            -5.413038
+          ],
+          [
+            37.330953,
+            -5.413326
+          ],
+          [
+            37.33111,
+            -5.413679
+          ],
+          [
+            37.331353,
+            -5.414047
+          ],
+          [
+            37.331454,
+            -5.4142
+          ],
+          [
+            37.331734,
+            -5.414521
+          ],
+          [
+            37.331781,
+            -5.414574
+          ],
+          [
+            37.331868,
+            -5.41467
+          ],
+          [
+            37.331887,
+            -5.414692
+          ],
+          [
+            37.331797,
+            -5.414806
+          ],
+          [
+            37.331665,
+            -5.414935
+          ],
+          [
+            37.331674,
+            -5.415015
+          ],
+          [
+            37.331695,
+            -5.415193
+          ],
+          [
+            37.331716,
+            -5.415372
+          ],
+          [
+            37.331742,
+            -5.415525
+          ],
+          [
+            37.331773,
+            -5.415511
+          ],
+          [
+            37.331933,
+            -5.415506
+          ],
+          [
+            37.331963,
+            -5.415707
+          ],
+          [
+            37.332001,
+            -5.415692
+          ],
+          [
+            37.332128,
+            -5.415674
+          ],
+          [
+            37.33251,
+            -5.415706
+          ],
+          [
+            37.332317,
+            -5.416343
+          ],
+          [
+            37.332253,
+            -5.41633
+          ],
+          [
+            37.332024,
+            -5.416607
+          ],
+          [
+            37.33176,
+            -5.416479
+          ],
+          [
+            37.331535,
+            -5.41631
+          ],
+          [
+            37.331322,
+            -5.416072
+          ],
+          [
+            37.331249,
+            -5.415963
+          ],
+          [
+            37.331218,
+            -5.415831
+          ],
+          [
+            37.331168,
+            -5.41552
+          ],
+          [
+            37.331144,
+            -5.415328
+          ],
+          [
+            37.331111,
+            -5.415097
+          ],
+          [
+            37.330964,
+            -5.414629
+          ],
+          [
+            37.330916,
+            -5.414656
+          ],
+          [
+            37.3303,
+            -5.414979
+          ],
+          [
+            37.330204,
+            -5.415029
+          ],
+          [
+            37.329931,
+            -5.415221
+          ],
+          [
+            37.329507,
+            -5.415527
+          ],
+          [
+            37.329256,
+            -5.415744
+          ],
+          [
+            37.329117,
+            -5.415577
+          ],
+          [
+            37.329053,
+            -5.41566
+          ],
+          [
+            37.328575,
+            -5.415954
+          ],
+          [
+            37.328534,
+            -5.415973
+          ],
+          [
+            37.328199,
+            -5.416217
+          ],
+          [
+            37.327978,
+            -5.416404
+          ],
+          [
+            37.327942,
+            -5.416451
+          ],
+          [
+            37.327678,
+            -5.416314
+          ],
+          [
+            37.327887,
+            -5.415937
+          ],
+          [
+            37.328126,
+            -5.415565
+          ],
+          [
+            37.328119,
+            -5.415558
+          ]
+        ],
+        "horas": [
+          {
+            "hora": "19:30 y 23:45",
+            "texto": "San Sebastián",
+            "punto": [
+              37.328119,
+              -5.415558
+            ],
+            "caja": [
+              -259,
+              -95
+            ]
+          },
+          {
+            "hora": "20:00",
+            "texto": "Santa Clara",
+            "punto": [
+              37.326305,
+              -5.415969
+            ],
+            "caja": [
+              62,
+              -26
+            ]
+          },
+          {
+            "hora": "21:00",
+            "texto": "Esquina con Gudiel",
+            "punto": [
+              37.328789,
+              -5.41524
+            ],
+            "caja": [
+              85,
+              -26
+            ]
+          },
+          {
+            "hora": "22:00",
+            "texto": "Cristóbal de Morales",
+            "punto": [
+              37.332253,
+              -5.41633
+            ],
+            "caja": [
+              -270,
+              44
+            ]
+          },
+          {
+            "hora": "23:00",
+            "texto": "San Pedro",
+            "punto": [
+              37.328534,
+              -5.415973
+            ],
+            "caja": [
+              -174,
+              60
+            ]
+          }
+        ],
+        "calles": [
+          {
+            "texto": "Orgaz (O. Salvador Barrera)",
+            "punto": [
+              37.32744,
+              -5.416224
+            ],
+            "giro": 325
+          },
+          {
+            "texto": "Niño de Marchena",
+            "punto": [
+              37.325455,
+              -5.414676
+            ],
+            "giro": -38
+          },
+          {
+            "texto": "Gudiel",
+            "punto": [
+              37.329727,
+              -5.414167
+            ],
+            "giro": -46
+          },
+          {
+            "texto": "Carrera",
+            "punto": [
+              37.331579,
+              -5.41394
+            ],
+            "giro": 40
+          },
+          {
+            "texto": "Padre Marchena",
+            "punto": [
+              37.330963,
+              -5.415997
+            ],
+            "giro": 16
+          },
+          {
+            "texto": "San Francisco",
+            "punto": [
+              37.33034,
+              -5.415269
+            ],
+            "giro": 293
+          }
+        ]
+      }
+    },
+    {
+      "id": "vera-cruz",
+      "nombre": "Vera Cruz",
+      "nombreCompleto": "Archicofradía del Señor de la Santa Vera Cruz y Nuestra Señora de la Esperanza Coronada",
+      "colores": [
+        "#12944F"
+      ],
+      "escudo": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/escudos/vera-cruz-2027.png",
+      "senor": {
+        "nombre": "Señor de la Santa Vera Cruz"
+      },
+      "virgen": {
+        "nombre": "Nuestra Señora de la Esperanza Coronada"
+      },
+      "pasos": [
+        {
+          "nombre": "Señor de la Vera Cruz",
+          "musica": "Cornetas y Tambores María Santísima de la Palma"
+        },
+        {
+          "nombre": "Esperanza Coronada",
+          "musica": "Banda de Música Villa de Marchena"
+        }
+      ],
+      "recorrido": {
+        "puntos": [
+          [
+            37.329507,
+            -5.415527
+          ],
+          [
+            37.329256,
+            -5.415744
+          ],
+          [
+            37.329117,
+            -5.415577
+          ],
+          [
+            37.329151,
+            -5.415512
+          ],
+          [
+            37.329424,
+            -5.414994
+          ],
+          [
+            37.329708,
+            -5.414534
+          ],
+          [
+            37.329939,
+            -5.414158
+          ],
+          [
+            37.330487,
+            -5.413405
+          ],
+          [
+            37.330635,
+            -5.413213
+          ],
+          [
+            37.330742,
+            -5.413074
+          ],
+          [
+            37.330846,
+            -5.413038
+          ],
+          [
+            37.330953,
+            -5.413326
+          ],
+          [
+            37.33111,
+            -5.413679
+          ],
+          [
+            37.331353,
+            -5.414047
+          ],
+          [
+            37.331454,
+            -5.4142
+          ],
+          [
+            37.330964,
+            -5.414629
+          ],
+          [
+            37.331111,
+            -5.415097
+          ],
+          [
+            37.331144,
+            -5.415328
+          ],
+          [
+            37.331168,
+            -5.41552
+          ],
+          [
+            37.331218,
+            -5.415831
+          ],
+          [
+            37.331249,
+            -5.415963
+          ],
+          [
+            37.331322,
+            -5.416072
+          ],
+          [
+            37.331535,
+            -5.41631
+          ],
+          [
+            37.33176,
+            -5.416479
+          ],
+          [
+            37.332024,
+            -5.416607
+          ],
+          [
+            37.331844,
+            -5.417375
+          ],
+          [
+            37.331848,
+            -5.417371
+          ],
+          [
+            37.332102,
+            -5.417447
+          ],
+          [
+            37.332324,
+            -5.417029
+          ],
+          [
+            37.332436,
+            -5.416858
+          ],
+          [
+            37.332474,
+            -5.416799
+          ],
+          [
+            37.33253,
+            -5.416695
+          ],
+          [
+            37.332559,
+            -5.41663
+          ],
+          [
+            37.332687,
+            -5.416241
+          ],
+          [
+            37.332803,
+            -5.41582
+          ],
+          [
+            37.332829,
+            -5.415707
+          ],
+          [
+            37.332761,
+            -5.415716
+          ],
+          [
+            37.33251,
+            -5.415706
+          ],
+          [
+            37.332128,
+            -5.415674
+          ],
+          [
+            37.332001,
+            -5.415692
+          ],
+          [
+            37.331963,
+            -5.415707
+          ],
+          [
+            37.331786,
+            -5.415777
+          ],
+          [
+            37.331736,
+            -5.415797
+          ],
+          [
+            37.331596,
+            -5.415858
+          ],
+          [
+            37.331497,
+            -5.415938
+          ],
+          [
+            37.331322,
+            -5.416072
+          ],
+          [
+            37.331249,
+            -5.415963
+          ],
+          [
+            37.331218,
+            -5.415831
+          ],
+          [
+            37.331168,
+            -5.41552
+          ],
+          [
+            37.331144,
+            -5.415328
+          ],
+          [
+            37.331111,
+            -5.415097
+          ],
+          [
+            37.330964,
+            -5.414629
+          ],
+          [
+            37.330916,
+            -5.414656
+          ],
+          [
+            37.3303,
+            -5.414979
+          ],
+          [
+            37.330204,
+            -5.415029
+          ],
+          [
+            37.329931,
+            -5.415221
+          ],
+          [
+            37.329507,
+            -5.415527
+          ]
+        ],
+        "horas": [
+          {
+            "hora": "22:00 y 01:45",
+            "texto": "San Francisco",
+            "punto": [
+              37.329507,
+              -5.415527
+            ],
+            "caja": [
+              -239,
+              31
+            ]
+          },
+          {
+            "hora": "23:00",
+            "texto": "Carrera",
+            "punto": [
+              37.33111,
+              -5.413679
+            ],
+            "caja": [
+              -124,
+              54
+            ]
+          },
+          {
+            "hora": "00:00",
+            "texto": "Dr. Diego Sánchez",
+            "punto": [
+              37.332559,
+              -5.41663
+            ],
+            "caja": [
+              -255,
+              -43
+            ]
+          },
+          {
+            "hora": "01:00",
+            "texto": "Padre Marchena",
+            "punto": [
+              37.331168,
+              -5.41552
+            ],
+            "caja": [
+              -98,
+              60
+            ]
+          }
+        ],
+        "calles": [
+          {
+            "texto": "Las Torres",
+            "punto": [
+              37.329936,
+              -5.414455
+            ],
+            "giro": -38
+          },
+          {
+            "texto": "Cristóbal de Morales",
+            "punto": [
+              37.33207,
+              -5.417041
+            ],
+            "giro": 344
+          },
+          {
+            "texto": "San Juan",
+            "punto": [
+              37.331718,
+              -5.41715
+            ],
+            "giro": -54
+          },
+          {
+            "texto": "Sastre",
+            "punto": [
+              37.331804,
+              -5.415957
+            ],
+            "giro": 287
+          }
+        ]
+      }
+    },
+    {
+      "id": "jesus-nazareno",
+      "nombre": "Jesús Nazareno",
+      "nombreCompleto": "Archicofradía del Santísimo Sacramento, Pontificia y Real Hermandad de Nuestro Padre Jesús Nazareno, María Santísima de las Lágrimas y San Juan Evangelista",
+      "colores": [
+        "#7B3FA8"
+      ],
+      "escudo": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/escudos/jesus-nazareno-2027.png",
+      "senor": {
+        "nombre": "Nuestro Padre Jesús Nazareno"
+      },
+      "virgen": {
+        "nombre": "María Santísima de las Lágrimas"
+      },
+      "pasos": [
+        {
+          "nombre": "Jesús Nazareno",
+          "musica": "Centuria Romana Nuestro Padre Jesús Nazareno y Ntra. Sra. del Carmen"
+        },
+        {
+          "nombre": "San Juan Evangelista",
+          "musica": "A. M. Carlos III, de La Carlota"
+        },
+        {
+          "nombre": "Virgen de las Lágrimas",
+          "musica": "A. M. AMUECI, de Écija"
+        }
+      ],
+      "nota": "Sale en silencio. Las bandas se suman después del Mandato.",
+      "recorrido": {
+        "puntos": [
+          [
+            37.32818,
+            -5.420355
+          ],
+          [
+            37.328212,
+            -5.420333
+          ],
+          [
+            37.328512,
+            -5.419993
+          ],
+          [
+            37.328634,
+            -5.419867
+          ],
+          [
+            37.329094,
+            -5.41939
+          ],
+          [
+            37.329349,
+            -5.419136
+          ],
+          [
+            37.329453,
+            -5.419123
+          ],
+          [
+            37.329696,
+            -5.419093
+          ],
+          [
+            37.329764,
+            -5.41906
+          ],
+          [
+            37.330124,
+            -5.418922
+          ],
+          [
+            37.330378,
+            -5.418785
+          ],
+          [
+            37.330575,
+            -5.418646
+          ],
+          [
+            37.330801,
+            -5.418262
+          ],
+          [
+            37.330905,
+            -5.418299
+          ],
+          [
+            37.331119,
+            -5.418062
+          ],
+          [
+            37.331172,
+            -5.418003
+          ],
+          [
+            37.331061,
+            -5.41792
+          ],
+          [
+            37.330738,
+            -5.417679
+          ],
+          [
+            37.330658,
+            -5.417619
+          ],
+          [
+            37.330587,
+            -5.417555
+          ],
+          [
+            37.330406,
+            -5.417393
+          ],
+          [
+            37.330113,
+            -5.417131
+          ],
+          [
+            37.32981,
+            -5.416892
+          ],
+          [
+            37.329586,
+            -5.416445
+          ],
+          [
+            37.329424,
+            -5.41614
+          ],
+          [
+            37.329256,
+            -5.415744
+          ],
+          [
+            37.329507,
+            -5.415527
+          ],
+          [
+            37.329931,
+            -5.415221
+          ],
+          [
+            37.330204,
+            -5.415029
+          ],
+          [
+            37.3303,
+            -5.414979
+          ],
+          [
+            37.330916,
+            -5.414656
+          ],
+          [
+            37.330964,
+            -5.414629
+          ],
+          [
+            37.331111,
+            -5.415097
+          ],
+          [
+            37.331144,
+            -5.415328
+          ],
+          [
+            37.331168,
+            -5.41552
+          ],
+          [
+            37.331218,
+            -5.415831
+          ],
+          [
+            37.331249,
+            -5.415963
+          ],
+          [
+            37.331322,
+            -5.416072
+          ],
+          [
+            37.331535,
+            -5.41631
+          ],
+          [
+            37.33176,
+            -5.416479
+          ],
+          [
+            37.332024,
+            -5.416607
+          ],
+          [
+            37.331844,
+            -5.417375
+          ],
+          [
+            37.331848,
+            -5.417371
+          ],
+          [
+            37.332102,
+            -5.417447
+          ],
+          [
+            37.332324,
+            -5.417029
+          ],
+          [
+            37.332436,
+            -5.416858
+          ],
+          [
+            37.332474,
+            -5.416799
+          ],
+          [
+            37.33253,
+            -5.416695
+          ],
+          [
+            37.332559,
+            -5.41663
+          ],
+          [
+            37.332687,
+            -5.416241
+          ],
+          [
+            37.332803,
+            -5.41582
+          ],
+          [
+            37.332829,
+            -5.415707
+          ],
+          [
+            37.332761,
+            -5.415716
+          ],
+          [
+            37.33251,
+            -5.415706
+          ],
+          [
+            37.332651,
+            -5.415321
+          ],
+          [
+            37.33269,
+            -5.415245
+          ],
+          [
+            37.332466,
+            -5.415091
+          ],
+          [
+            37.332406,
+            -5.415057
+          ],
+          [
+            37.332336,
+            -5.415021
+          ],
+          [
+            37.331968,
+            -5.414779
+          ],
+          [
+            37.331887,
+            -5.414692
+          ],
+          [
+            37.331868,
+            -5.41467
+          ],
+          [
+            37.331781,
+            -5.414574
+          ],
+          [
+            37.331734,
+            -5.414521
+          ],
+          [
+            37.331454,
+            -5.4142
+          ],
+          [
+            37.331353,
+            -5.414047
+          ],
+          [
+            37.33111,
+            -5.413679
+          ],
+          [
+            37.330953,
+            -5.413326
+          ],
+          [
+            37.330846,
+            -5.413038
+          ],
+          [
+            37.330742,
+            -5.413074
+          ],
+          [
+            37.330635,
+            -5.413213
+          ],
+          [
+            37.330487,
+            -5.413405
+          ],
+          [
+            37.329939,
+            -5.414158
+          ],
+          [
+            37.329708,
+            -5.414534
+          ],
+          [
+            37.329424,
+            -5.414994
+          ],
+          [
+            37.329151,
+            -5.415512
+          ],
+          [
+            37.329117,
+            -5.415577
+          ],
+          [
+            37.329067,
+            -5.415527
+          ],
+          [
+            37.328789,
+            -5.41524
+          ],
+          [
+            37.328532,
+            -5.414976
+          ],
+          [
+            37.328489,
+            -5.414932
+          ],
+          [
+            37.32842,
+            -5.414861
+          ],
+          [
+            37.328244,
+            -5.41468
+          ],
+          [
+            37.32789,
+            -5.414317
+          ],
+          [
+            37.327826,
+            -5.414251
+          ],
+          [
+            37.326886,
+            -5.413236
+          ],
+          [
+            37.326689,
+            -5.41305
+          ],
+          [
+            37.326368,
+            -5.412785
+          ],
+          [
+            37.326071,
+            -5.413424
+          ],
+          [
+            37.325958,
+            -5.413639
+          ],
+          [
+            37.325875,
+            -5.413732
+          ],
+          [
+            37.325722,
+            -5.413883
+          ],
+          [
+            37.32544,
+            -5.414231
+          ],
+          [
+            37.325109,
+            -5.41477
+          ],
+          [
+            37.32505,
+            -5.414864
+          ],
+          [
+            37.324896,
+            -5.415153
+          ],
+          [
+            37.324721,
+            -5.415503
+          ],
+          [
+            37.324667,
+            -5.415691
+          ],
+          [
+            37.325169,
+            -5.415801
+          ],
+          [
+            37.325787,
+            -5.415897
+          ],
+          [
+            37.326305,
+            -5.415969
+          ],
+          [
+            37.326858,
+            -5.416046
+          ],
+          [
+            37.327131,
+            -5.416122
+          ],
+          [
+            37.327211,
+            -5.416144
+          ],
+          [
+            37.32728,
+            -5.416164
+          ],
+          [
+            37.327447,
+            -5.41621
+          ],
+          [
+            37.327534,
+            -5.416249
+          ],
+          [
+            37.327678,
+            -5.416314
+          ],
+          [
+            37.327942,
+            -5.416451
+          ],
+          [
+            37.328001,
+            -5.416509
+          ],
+          [
+            37.328057,
+            -5.416573
+          ],
+          [
+            37.328137,
+            -5.41679
+          ],
+          [
+            37.328228,
+            -5.417078
+          ],
+          [
+            37.32825,
+            -5.417187
+          ],
+          [
+            37.328265,
+            -5.417237
+          ],
+          [
+            37.328377,
+            -5.417623
+          ],
+          [
+            37.328495,
+            -5.418159
+          ],
+          [
+            37.328518,
+            -5.41834
+          ],
+          [
+            37.328454,
+            -5.418781
+          ],
+          [
+            37.328346,
+            -5.419378
+          ],
+          [
+            37.328242,
+            -5.419966
+          ],
+          [
+            37.32818,
+            -5.420355
+          ]
+        ],
+        "horas": [
+          {
+            "hora": "06:00 y 14:00",
+            "texto": "San Miguel",
+            "punto": [
+              37.32818,
+              -5.420355
+            ],
+            "caja": [
+              54,
+              31
+            ]
+          },
+          {
+            "hora": "07:00",
+            "texto": "Prendimiento",
+            "punto": [
+              37.331172,
+              -5.418003
+            ],
+            "caja": [
+              -204,
+              -10
+            ]
+          },
+          {
+            "hora": "08:00",
+            "texto": "San Francisco",
+            "punto": [
+              37.329256,
+              -5.415744
+            ],
+            "caja": [
+              -214,
+              -10
+            ]
+          },
+          {
+            "hora": "09:00",
+            "texto": "Dr. Diego Sánchez",
+            "punto": [
+              37.33253,
+              -5.416695
+            ],
+            "caja": [
+              -255,
+              -43
+            ]
+          },
+          {
+            "hora": "10:00",
+            "texto": "El Mandato",
+            "punto": [
+              37.332406,
+              -5.415057
+            ],
+            "caja": [
+              62,
+              -26
+            ]
+          },
+          {
+            "hora": "11:00",
+            "texto": "Las Torres",
+            "punto": [
+              37.329939,
+              -5.414158
+            ],
+            "caja": [
+              62,
+              -26
+            ]
+          },
+          {
+            "hora": "12:00",
+            "texto": "San Sebastián",
+            "punto": [
+              37.328244,
+              -5.41468
+            ],
+            "caja": [
+              62,
+              -26
+            ]
+          },
+          {
+            "hora": "13:00",
+            "texto": "Santa Clara",
+            "punto": [
+              37.327447,
+              -5.41621
+            ],
+            "caja": [
+              54,
+              31
+            ]
+          }
+        ],
+        "calles": [
+          {
+            "texto": "Rojas Marcos",
+            "punto": [
+              37.330127,
+              -5.416681
+            ],
+            "giro": 58
+          },
+          {
+            "texto": "Padre Marchena",
+            "punto": [
+              37.330952,
+              -5.416001
+            ],
+            "giro": 16
+          },
+          {
+            "texto": "Ducal",
+            "punto": [
+              37.332692,
+              -5.414905
+            ],
+            "giro": 61
+          },
+          {
+            "texto": "Carrera",
+            "punto": [
+              37.331916,
+              -5.414324
+            ],
+            "giro": 48
+          },
+          {
+            "texto": "Niño de Marchena",
+            "punto": [
+              37.325747,
+              -5.414271
+            ],
+            "giro": 314
+          },
+          {
+            "texto": "Sevilla",
+            "punto": [
+              37.328666,
+              -5.417811
+            ],
+            "giro": 15
+          }
+        ]
+      }
+    },
+    {
+      "id": "cristo-san-pedro",
+      "nombre": "Cristo de San Pedro",
+      "nombreCompleto": "Hermandad del Santísimo Cristo de San Pedro y María Santísima de las Angustias",
+      "colores": [
+        "#111111",
+        "#E0342B"
+      ],
+      "escudo": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/escudos/cristo-san-pedro-2027.png",
+      "senor": {
+        "nombre": "Santísimo Cristo de San Pedro"
+      },
+      "virgen": {
+        "nombre": "María Santísima de las Angustias"
+      },
+      "pasos": [
+        {
+          "nombre": "Cristo de San Pedro",
+          "musica": "Capilla musical y cantores del Miserere de Eslava"
+        },
+        {
+          "nombre": "Virgen de las Angustias",
+          "musica": "Banda de Música Villa de Marchena"
+        }
+      ],
+      "recorrido": {
+        "puntos": [
+          [
+            37.329424,
+            -5.41614
+          ],
+          [
+            37.329256,
+            -5.415744
+          ],
+          [
+            37.329507,
+            -5.415527
+          ],
+          [
+            37.329931,
+            -5.415221
+          ],
+          [
+            37.330204,
+            -5.415029
+          ],
+          [
+            37.3303,
+            -5.414979
+          ],
+          [
+            37.330916,
+            -5.414656
+          ],
+          [
+            37.330964,
+            -5.414629
+          ],
+          [
+            37.331454,
+            -5.4142
+          ],
+          [
+            37.331353,
+            -5.414047
+          ],
+          [
+            37.33111,
+            -5.413679
+          ],
+          [
+            37.330953,
+            -5.413326
+          ],
+          [
+            37.330846,
+            -5.413038
+          ],
+          [
+            37.330742,
+            -5.413074
+          ],
+          [
+            37.330635,
+            -5.413213
+          ],
+          [
+            37.330487,
+            -5.413405
+          ],
+          [
+            37.329939,
+            -5.414158
+          ],
+          [
+            37.329708,
+            -5.414534
+          ],
+          [
+            37.329424,
+            -5.414994
+          ],
+          [
+            37.329151,
+            -5.415512
+          ],
+          [
+            37.329117,
+            -5.415577
+          ],
+          [
+            37.329053,
+            -5.41566
+          ],
+          [
+            37.328575,
+            -5.415954
+          ],
+          [
+            37.328534,
+            -5.415973
+          ],
+          [
+            37.328199,
+            -5.416217
+          ],
+          [
+            37.327978,
+            -5.416404
+          ],
+          [
+            37.327942,
+            -5.416451
+          ],
+          [
+            37.327678,
+            -5.416314
+          ],
+          [
+            37.327534,
+            -5.416249
+          ],
+          [
+            37.327447,
+            -5.41621
+          ],
+          [
+            37.32728,
+            -5.416164
+          ],
+          [
+            37.327211,
+            -5.416144
+          ],
+          [
+            37.327131,
+            -5.416122
+          ],
+          [
+            37.327261,
+            -5.415891
+          ],
+          [
+            37.327364,
+            -5.415709
+          ],
+          [
+            37.327522,
+            -5.415474
+          ],
+          [
+            37.327765,
+            -5.415178
+          ],
+          [
+            37.328244,
+            -5.41468
+          ],
+          [
+            37.32842,
+            -5.414861
+          ],
+          [
+            37.328489,
+            -5.414932
+          ],
+          [
+            37.328532,
+            -5.414976
+          ],
+          [
+            37.328789,
+            -5.41524
+          ],
+          [
+            37.329067,
+            -5.415527
+          ],
+          [
+            37.329117,
+            -5.415577
+          ],
+          [
+            37.329256,
+            -5.415744
+          ],
+          [
+            37.329424,
+            -5.41614
+          ]
+        ],
+        "horas": [
+          {
+            "hora": "20:30 y 23:45",
+            "texto": "San Pedro Mártir",
+            "punto": [
+              37.329424,
+              -5.41614
+            ],
+            "caja": [
+              -217,
+              54
+            ]
+          },
+          {
+            "hora": "21:00",
+            "texto": "San Francisco",
+            "punto": [
+              37.330204,
+              -5.415029
+            ],
+            "caja": [
+              -214,
+              -10
+            ]
+          },
+          {
+            "hora": "22:00",
+            "texto": "Las Torres",
+            "punto": [
+              37.330487,
+              -5.413405
+            ],
+            "caja": [
+              62,
+              -26
+            ]
+          },
+          {
+            "hora": "23:00",
+            "texto": "Orgaz",
+            "punto": [
+              37.327522,
+              -5.415474
+            ],
+            "caja": [
+              62,
+              -26
+            ]
+          }
+        ],
+        "calles": [
+          {
+            "texto": "Rojas Marcos",
+            "punto": [
+              37.329148,
+              -5.416071
+            ],
+            "giro": 28
+          },
+          {
+            "texto": "Carrera",
+            "punto": [
+              37.331341,
+              -5.413749
+            ],
+            "giro": 40
+          },
+          {
+            "texto": "San Pedro",
+            "punto": [
+              37.328603,
+              -5.416131
+            ],
+            "giro": 290
+          },
+          {
+            "texto": "Santa Clara",
+            "punto": [
+              37.327432,
+              -5.416437
+            ],
+            "giro": 70
+          },
+          {
+            "texto": "Orgaz (O. Salvador Barrera)",
+            "punto": [
+              37.327054,
+              -5.41588
+            ],
+            "giro": -35
+          },
+          {
+            "texto": "San Sebastián",
+            "punto": [
+              37.3286,
+              -5.414816
+            ],
+            "giro": 51
+          }
+        ]
+      }
+    },
+    {
+      "id": "soledad",
+      "nombre": "Soledad",
+      "nombreCompleto": "Hermandad del Santo Entierro, Nuestra Señora y Madre de la Soledad y Triunfo de la Santa Cruz",
+      "colores": [
+        "#F4F1EA",
+        "#111111"
+      ],
+      "escudo": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/escudos/soledad-2027.png",
+      "senor": {
+        "nombre": "Santo Entierro de Cristo"
+      },
+      "virgen": {
+        "nombre": "Nuestra Señora y Madre de la Soledad"
+      },
+      "pasos": [
+        {
+          "nombre": "Triunfo de la Santa Cruz",
+          "musica": "Cornetas y Tambores Ntra. Sra. de la Merced, de El Viso del Alcor"
+        },
+        {
+          "nombre": "Santo Entierro",
+          "musica": "Cornetas y Tambores del Nazareno, de Arahal"
+        },
+        {
+          "nombre": "Virgen de la Soledad",
+          "musica": "Banda de Música de la Cruz Roja, de Sevilla"
+        }
+      ],
+      "nota": "En 2026 el paso del Santo Entierro entró hacia las 23:45 y el palio de la Virgen, hacia las 03:00.",
+      "recorrido": {
+        "puntos": [
+          [
+            37.33358,
+            -5.416027
+          ],
+          [
+            37.333561,
+            -5.416011
+          ],
+          [
+            37.333575,
+            -5.41598
+          ],
+          [
+            37.333335,
+            -5.415797
+          ],
+          [
+            37.333286,
+            -5.415878
+          ],
+          [
+            37.33325,
+            -5.415852
+          ],
+          [
+            37.333114,
+            -5.415729
+          ],
+          [
+            37.333025,
+            -5.415711
+          ],
+          [
+            37.332928,
+            -5.415704
+          ],
+          [
+            37.332859,
+            -5.415703
+          ],
+          [
+            37.332829,
+            -5.415707
+          ],
+          [
+            37.332803,
+            -5.41582
+          ],
+          [
+            37.332687,
+            -5.416241
+          ],
+          [
+            37.332559,
+            -5.41663
+          ],
+          [
+            37.33253,
+            -5.416695
+          ],
+          [
+            37.332474,
+            -5.416799
+          ],
+          [
+            37.332436,
+            -5.416858
+          ],
+          [
+            37.332324,
+            -5.417029
+          ],
+          [
+            37.332102,
+            -5.417447
+          ],
+          [
+            37.331848,
+            -5.417371
+          ],
+          [
+            37.331844,
+            -5.417375
+          ],
+          [
+            37.332024,
+            -5.416607
+          ],
+          [
+            37.33176,
+            -5.416479
+          ],
+          [
+            37.331535,
+            -5.41631
+          ],
+          [
+            37.331322,
+            -5.416072
+          ],
+          [
+            37.331249,
+            -5.415963
+          ],
+          [
+            37.331218,
+            -5.415831
+          ],
+          [
+            37.331168,
+            -5.41552
+          ],
+          [
+            37.331144,
+            -5.415328
+          ],
+          [
+            37.331111,
+            -5.415097
+          ],
+          [
+            37.330964,
+            -5.414629
+          ],
+          [
+            37.330916,
+            -5.414656
+          ],
+          [
+            37.3303,
+            -5.414979
+          ],
+          [
+            37.330204,
+            -5.415029
+          ],
+          [
+            37.329931,
+            -5.415221
+          ],
+          [
+            37.329507,
+            -5.415527
+          ],
+          [
+            37.329256,
+            -5.415744
+          ],
+          [
+            37.329117,
+            -5.415577
+          ],
+          [
+            37.329067,
+            -5.415527
+          ],
+          [
+            37.328789,
+            -5.41524
+          ],
+          [
+            37.328532,
+            -5.414976
+          ],
+          [
+            37.328489,
+            -5.414932
+          ],
+          [
+            37.32842,
+            -5.414861
+          ],
+          [
+            37.328244,
+            -5.41468
+          ],
+          [
+            37.327765,
+            -5.415178
+          ],
+          [
+            37.327522,
+            -5.415474
+          ],
+          [
+            37.327364,
+            -5.415709
+          ],
+          [
+            37.327261,
+            -5.415891
+          ],
+          [
+            37.327131,
+            -5.416122
+          ],
+          [
+            37.327211,
+            -5.416144
+          ],
+          [
+            37.32728,
+            -5.416164
+          ],
+          [
+            37.327447,
+            -5.41621
+          ],
+          [
+            37.327534,
+            -5.416249
+          ],
+          [
+            37.327678,
+            -5.416314
+          ],
+          [
+            37.327942,
+            -5.416451
+          ],
+          [
+            37.327978,
+            -5.416404
+          ],
+          [
+            37.328199,
+            -5.416217
+          ],
+          [
+            37.328534,
+            -5.415973
+          ],
+          [
+            37.328575,
+            -5.415954
+          ],
+          [
+            37.329053,
+            -5.41566
+          ],
+          [
+            37.329117,
+            -5.415577
+          ],
+          [
+            37.329151,
+            -5.415512
+          ],
+          [
+            37.329424,
+            -5.414994
+          ],
+          [
+            37.329708,
+            -5.414534
+          ],
+          [
+            37.329939,
+            -5.414158
+          ],
+          [
+            37.330487,
+            -5.413405
+          ],
+          [
+            37.330635,
+            -5.413213
+          ],
+          [
+            37.330742,
+            -5.413074
+          ],
+          [
+            37.330846,
+            -5.413038
+          ],
+          [
+            37.330953,
+            -5.413326
+          ],
+          [
+            37.33111,
+            -5.413679
+          ],
+          [
+            37.331353,
+            -5.414047
+          ],
+          [
+            37.331454,
+            -5.4142
+          ],
+          [
+            37.330964,
+            -5.414629
+          ],
+          [
+            37.331111,
+            -5.415097
+          ],
+          [
+            37.331144,
+            -5.415328
+          ],
+          [
+            37.331168,
+            -5.41552
+          ],
+          [
+            37.331218,
+            -5.415831
+          ],
+          [
+            37.331249,
+            -5.415963
+          ],
+          [
+            37.331322,
+            -5.416072
+          ],
+          [
+            37.331497,
+            -5.415938
+          ],
+          [
+            37.331596,
+            -5.415858
+          ],
+          [
+            37.331736,
+            -5.415797
+          ],
+          [
+            37.331786,
+            -5.415777
+          ],
+          [
+            37.331963,
+            -5.415707
+          ],
+          [
+            37.332001,
+            -5.415692
+          ],
+          [
+            37.332128,
+            -5.415674
+          ],
+          [
+            37.33251,
+            -5.415706
+          ],
+          [
+            37.332651,
+            -5.415321
+          ],
+          [
+            37.33269,
+            -5.415245
+          ],
+          [
+            37.332466,
+            -5.415091
+          ],
+          [
+            37.332406,
+            -5.415057
+          ],
+          [
+            37.332466,
+            -5.415091
+          ],
+          [
+            37.33269,
+            -5.415245
+          ],
+          [
+            37.332783,
+            -5.415309
+          ],
+          [
+            37.332823,
+            -5.415439
+          ],
+          [
+            37.332874,
+            -5.415502
+          ],
+          [
+            37.332829,
+            -5.415707
+          ],
+          [
+            37.332859,
+            -5.415703
+          ],
+          [
+            37.332928,
+            -5.415704
+          ],
+          [
+            37.333025,
+            -5.415711
+          ],
+          [
+            37.333114,
+            -5.415729
+          ],
+          [
+            37.33325,
+            -5.415852
+          ],
+          [
+            37.333286,
+            -5.415878
+          ],
+          [
+            37.333335,
+            -5.415797
+          ],
+          [
+            37.333575,
+            -5.41598
+          ],
+          [
+            37.333561,
+            -5.416011
+          ],
+          [
+            37.33358,
+            -5.416027
+          ]
+        ],
+        "horas": [
+          {
+            "hora": "18:30",
+            "texto": "Santa María",
+            "punto": [
+              37.33358,
+              -5.416027
+            ],
+            "caja": [
+              62,
+              -26
+            ]
+          },
+          {
+            "hora": "19:00",
+            "texto": "Plaza Cardenal Spínola",
+            "punto": [
+              37.332102,
+              -5.417447
+            ],
+            "caja": [
+              -145,
+              82
+            ]
+          },
+          {
+            "hora": "20:00",
+            "texto": "Cantillos",
+            "punto": [
+              37.329256,
+              -5.415744
+            ],
+            "caja": [
+              -158,
+              44
+            ]
+          },
+          {
+            "hora": "21:00",
+            "texto": "San Pedro",
+            "punto": [
+              37.328534,
+              -5.415973
+            ],
+            "caja": [
+              -187,
+              43
+            ]
+          },
+          {
+            "hora": "22:00",
+            "texto": "Padre Marchena",
+            "punto": [
+              37.331168,
+              -5.41552
+            ],
+            "caja": [
+              -196,
+              54
+            ]
+          },
+          {
+            "hora": "23:15",
+            "texto": "Palacio Ducal",
+            "punto": [
+              37.332406,
+              -5.415057
+            ],
+            "caja": [
+              62,
+              -26
+            ]
+          }
+        ],
+        "calles": [
+          {
+            "texto": "Dr. Diego Sánchez",
+            "punto": [
+              37.332708,
+              -5.416779
+            ],
+            "giro": 330
+          },
+          {
+            "texto": "San Francisco",
+            "punto": [
+              37.330324,
+              -5.415222
+            ],
+            "giro": 293
+          },
+          {
+            "texto": "San Sebastián",
+            "punto": [
+              37.328779,
+              -5.414925
+            ],
+            "giro": 51
+          },
+          {
+            "texto": "Orgaz (O. Salvador Barrera)",
+            "punto": [
+              37.327266,
+              -5.415404
+            ],
+            "giro": 320
+          },
+          {
+            "texto": "Santa Clara",
+            "punto": [
+              37.327314,
+              -5.416471
+            ],
+            "giro": 78
+          },
+          {
+            "texto": "Las Torres",
+            "punto": [
+              37.329972,
+              -5.41449
+            ],
+            "giro": -38
+          },
+          {
+            "texto": "Carrera",
+            "punto": [
+              37.331196,
+              -5.413387
+            ],
+            "giro": 29
+          },
+          {
+            "texto": "Sastre",
+            "punto": [
+              37.331817,
+              -5.416012
+            ],
+            "giro": -73
+          }
+        ]
+      }
+    }
+  ],
+  "calendario": {
+    "anio": 2027,
+    "verDesde": "2026-12-26",
+    "verHasta": "2027-04-04"
+  },
+  "publicado": 1798316600685
 }
