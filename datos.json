@@ -1951,7 +1951,7 @@
       "pie": ""
     }
   ],
-  "publicado": 1798368116396,
+  "publicado": 1798368191545,
   "hermandades": [
     {
       "id": "merced",
@@ -5471,6 +5471,24 @@
         "punto": [
           37.329119,
           -5.415305
+        ]
+      },
+      {
+        "id": "anuncio-gmhotel",
+        "nombre": "GMhotel",
+        "imagen": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/publicidad/gmhotel.jpg",
+        "desde": "2026-12-27",
+        "hasta": "2027-03-28",
+        "prioridad": 2,
+        "orden": 4,
+        "activo": true,
+        "enlace": {
+          "tipo": "web",
+          "valor": "https://gmhotel.es/"
+        },
+        "punto": [
+          37.328275,
+          -5.414619
         ]
       }
     ]
