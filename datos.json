@@ -1942,6 +1942,11 @@
   ],
   "galeria": [
     {
+      "id": "galeria-pared-taberna",
+      "imagen": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/fotos/20261227-pared-taberna.jpg",
+      "pie": ""
+    },
+    {
       "id": "galeria-tablero-2026",
       "imagen": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/fotos/20261227-tablero-cuenta-atras.jpg",
       "pie": ""
@@ -1957,7 +1962,7 @@
       "pie": ""
     }
   ],
-  "publicado": 1798395955716,
+  "publicado": 1798397031922,
   "hermandades": [
     {
       "id": "merced",
