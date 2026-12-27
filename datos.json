@@ -1956,7 +1956,7 @@
       "pie": ""
     }
   ],
-  "publicado": 1798394821360,
+  "publicado": 1798395760538,
   "hermandades": [
     {
       "id": "merced",
@@ -4814,7 +4814,7 @@
     {
       "id": "soledad",
       "nombre": "Soledad",
-      "nombreCompleto": "Hermandad del Santo Entierro, Nuestra Señora y Madre de la Soledad y Triunfo de la Santa Cruz",
+      "nombreCompleto": "Hermandad del Santo Entierro, Nuestra Señora y Madre de la Soledad Coronada y Triunfo de la Santa Cruz",
       "colores": [
         "#F4F1EA",
         "#111111"
@@ -4824,7 +4824,7 @@
         "nombre": "Santo Entierro de Cristo"
       },
       "virgen": {
-        "nombre": "Nuestra Señora y Madre de la Soledad"
+        "nombre": "Nuestra Señora y Madre de la Soledad Coronada"
       },
       "pasos": [
         {
