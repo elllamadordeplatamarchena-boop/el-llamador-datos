@@ -23,7 +23,8 @@
       "titulo": "Presentación del cartel de El Llamador",
       "fecha": "2027-02-10",
       "hora": "21:00",
-      "lugar": "Taberna Cofrade El Llamador"
+      "lugar": "Taberna Cofrade El Llamador",
+      "porConfirmar": true
     },
     {
       "id": "cofrade-2027-vc-vera-cruz",
@@ -1956,7 +1957,7 @@
       "pie": ""
     }
   ],
-  "publicado": 1798395760538,
+  "publicado": 1798395955716,
   "hermandades": [
     {
       "id": "merced",
@@ -2191,7 +2192,8 @@
             "giro": -39
           }
         ]
-      }
+      },
+      "nota": "Recorrido pendiente de confirmar."
     },
     {
       "id": "borriquita",
@@ -2217,7 +2219,7 @@
           "musica": "Banda de Música Villa de Marchena"
         }
       ],
-      "nota": "En 2026 hizo un tramo sin música en la calle Cruz, para las personas sensibles al ruido.",
+      "nota": "Bandas y recorrido pendientes de confirmar.\nEn 2026 hizo un tramo sin música en la calle Cruz, para las personas sensibles al ruido.",
       "recorrido": {
         "puntos": [
           [
@@ -2958,7 +2960,8 @@
             "giro": 325
           }
         ]
-      }
+      },
+      "nota": "Bandas y recorrido pendientes de confirmar."
     },
     {
       "id": "dulce-nombre",
@@ -3484,7 +3487,8 @@
             "giro": 293
           }
         ]
-      }
+      },
+      "nota": "Bandas y recorrido pendientes de confirmar."
     },
     {
       "id": "vera-cruz",
@@ -3825,7 +3829,8 @@
             "giro": 287
           }
         ]
-      }
+      },
+      "nota": "Bandas y recorrido pendientes de confirmar."
     },
     {
       "id": "jesus-nazareno",
@@ -3855,7 +3860,7 @@
           "musica": "A. M. AMUECI, de Écija"
         }
       ],
-      "nota": "Sale en silencio. Las bandas se suman después del Mandato.",
+      "nota": "Bandas y recorrido pendientes de confirmar.\nSale en silencio. Las bandas se suman después del Mandato.",
       "recorrido": {
         "puntos": [
           [
@@ -4809,7 +4814,8 @@
             "giro": 51
           }
         ]
-      }
+      },
+      "nota": "Bandas y recorrido pendientes de confirmar."
     },
     {
       "id": "soledad",
@@ -4840,7 +4846,7 @@
           "musica": "Banda de Música de la Cruz Roja, de Sevilla"
         }
       ],
-      "nota": "En 2026 el paso del Santo Entierro entró hacia las 23:45 y el palio de la Virgen, hacia las 03:00.",
+      "nota": "Bandas y recorrido pendientes de confirmar.\nEn 2026 el paso del Santo Entierro entró hacia las 23:45 y el palio de la Virgen, hacia las 03:00.",
       "recorrido": {
         "puntos": [
           [
