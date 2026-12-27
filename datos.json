@@ -1951,7 +1951,7 @@
       "pie": ""
     }
   ],
-  "publicado": 1798369207042,
+  "publicado": 1798372153625,
   "hermandades": [
     {
       "id": "merced",
@@ -5453,7 +5453,15 @@
         "punto": [
           37.327889,
           -5.414398
-        ]
+        ],
+        "logo": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/publicidad/logo-casa-manolo.jpg",
+        "contactos": {
+          "whatsapp": "630 64 37 86",
+          "instagram": "casamanolo_marchena",
+          "facebook": "https://www.facebook.com/people/Casa-Manolo-Marchena/100056370746369",
+          "web": "https://www.casamanolomarchena.com/",
+          "telefono": "954 84 30 11"
+        }
       },
       {
         "id": "anuncio-casa-carrillo",
@@ -5471,7 +5479,13 @@
         "punto": [
           37.329119,
           -5.415305
-        ]
+        ],
+        "logo": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/publicidad/logo-casa-carrillo.jpg",
+        "contactos": {
+          "whatsapp": "954 84 31 98",
+          "facebook": "https://www.facebook.com/people/Restaurante-Casa-Carrillo/100063647018128",
+          "web": "https://restaurantecasacarrillo.es/"
+        }
       },
       {
         "id": "anuncio-gmhotel",
@@ -5489,7 +5503,14 @@
         "punto": [
           37.328275,
           -5.414619
-        ]
+        ],
+        "logo": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/publicidad/logo-gmhotel.jpg",
+        "contactos": {
+          "instagram": "gmhotelmarchena",
+          "facebook": "gmhotelmarchena",
+          "web": "https://gmhotel.es/",
+          "telefono": "955 23 22 33"
+        }
       },
       {
         "id": "anuncio-taberna-el-llamador",
@@ -5507,7 +5528,11 @@
         "punto": [
           37.331437,
           -5.419267
-        ]
+        ],
+        "logo": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/publicidad/logo-taberna-el-llamador.jpg",
+        "contactos": {
+          "whatsapp": "+34 629 34 67 62"
+        }
       }
     ]
   }
