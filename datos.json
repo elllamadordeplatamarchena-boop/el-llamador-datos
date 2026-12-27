@@ -1951,7 +1951,7 @@
       "pie": ""
     }
   ],
-  "publicado": 1798323471525,
+  "publicado": 1798368116396,
   "hermandades": [
     {
       "id": "merced",
@@ -5436,6 +5436,42 @@
           "tipo": "instagram",
           "valor": "terranexagro"
         }
+      },
+      {
+        "id": "anuncio-casa-manolo",
+        "nombre": "Casa Manolo",
+        "imagen": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/publicidad/casa-manolo.jpg",
+        "desde": "2026-12-27",
+        "hasta": "2027-03-28",
+        "prioridad": 2,
+        "orden": 2,
+        "activo": true,
+        "enlace": {
+          "tipo": "web",
+          "valor": "https://www.casamanolomarchena.com/"
+        },
+        "punto": [
+          37.327889,
+          -5.414398
+        ]
+      },
+      {
+        "id": "anuncio-casa-carrillo",
+        "nombre": "Casa Carrillo",
+        "imagen": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/publicidad/casa-carrillo.jpg",
+        "desde": "2026-12-27",
+        "hasta": "2027-03-28",
+        "prioridad": 2,
+        "orden": 3,
+        "activo": true,
+        "enlace": {
+          "tipo": "web",
+          "valor": "https://restaurantecasacarrillo.es/"
+        },
+        "punto": [
+          37.329119,
+          -5.415305
+        ]
       }
     ]
   }
