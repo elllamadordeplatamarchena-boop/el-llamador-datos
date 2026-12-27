@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-26",
+  "actualizado": "2026-12-27",
   "noticias": [
     {
       "id": "noticias-mxm3td6g",
@@ -1941,6 +1941,11 @@
   ],
   "galeria": [
     {
+      "id": "galeria-tablero-2026",
+      "imagen": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/fotos/20261227-tablero-cuenta-atras.jpg",
+      "pie": ""
+    },
+    {
       "id": "galeria-mxm3yu9u",
       "imagen": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/fotos/20261213-181902-906884221-41368676096064604-703036707957.jpg",
       "pie": ""
@@ -1951,7 +1956,7 @@
       "pie": ""
     }
   ],
-  "publicado": 1798383263000,
+  "publicado": 1798394821360,
   "hermandades": [
     {
       "id": "merced",
