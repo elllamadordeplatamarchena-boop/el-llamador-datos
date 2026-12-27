@@ -1951,7 +1951,7 @@
       "pie": ""
     }
   ],
-  "publicado": 1798368256266,
+  "publicado": 1798368566352,
   "hermandades": [
     {
       "id": "merced",
@@ -5489,6 +5489,24 @@
         "punto": [
           37.328275,
           -5.414619
+        ]
+      },
+      {
+        "id": "anuncio-taberna-el-llamador",
+        "nombre": "Taberna El Llamador",
+        "imagen": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/publicidad/taberna-el-llamador.jpg",
+        "desde": "2026-12-27",
+        "hasta": "2027-03-28",
+        "prioridad": 2,
+        "orden": 5,
+        "activo": true,
+        "enlace": {
+          "tipo": "whatsapp",
+          "valor": "+34 629 34 67 62"
+        },
+        "punto": [
+          37.331437,
+          -5.419267
         ]
       }
     ]
