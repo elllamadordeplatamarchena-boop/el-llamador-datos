@@ -1,6 +1,8 @@
 {
-  "id": "mxorx6z8-ov1959",
-  "titulo": "Prueba 1.0.0",
-  "texto": "Se pone a prueba durante 14 días la nueva App El llamado de Plata",
-  "enviado": "2026-12-15 15:05"
+  "id": "my67abek-dq42ub",
+  "titulo": "Foto nueva en la galería",
+  "texto": "Entra en la Galería para verla",
+  "enviado": "2026-12-27 19:47",
+  "abrir": "galeria",
+  "imagen": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/fotos/20261227-pared-taberna.jpg"
 }
