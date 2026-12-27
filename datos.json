@@ -1951,7 +1951,7 @@
       "pie": ""
     }
   ],
-  "publicado": 1798372153625,
+  "publicado": 1798383263000,
   "hermandades": [
     {
       "id": "merced",
@@ -5421,7 +5421,7 @@
   },
   "publicidad": {
     "cadaBotones": 3,
-    "tope": 2,
+    "tope": 0,
     "anuncios": [
       {
         "id": "anuncio-terranex",
