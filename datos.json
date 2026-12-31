@@ -1962,7 +1962,7 @@
       "pie": ""
     }
   ],
-  "publicado": 1798397031922,
+  "publicado": 1798721353096,
   "hermandades": [
     {
       "id": "merced",
@@ -2221,10 +2221,11 @@
         },
         {
           "nombre": "Virgen de la Palma",
-          "musica": "Banda de Música Villa de Marchena"
+          "musica": "Banda de Música Villa de Marchena",
+          "capataz": "Manuel Benítez"
         }
       ],
-      "nota": "Bandas y recorrido pendientes de confirmar.\nEn 2026 hizo un tramo sin música en la calle Cruz, para las personas sensibles al ruido.",
+      "nota": "Capataces, bandas y recorrido pendientes de confirmar.\nEn 2026 hizo un tramo sin música en la calle Cruz, para las personas sensibles al ruido.",
       "recorrido": {
         "puntos": [
           [
@@ -2588,6 +2589,9 @@
             "giro": 325
           }
         ]
+      },
+      "contactos": {
+        "facebook": "HermandadDeLaBorriquitaMarchena"
       }
     },
     {
@@ -2607,11 +2611,12 @@
       "pasos": [
         {
           "nombre": "Señor de la Humildad",
-          "musica": "A. M. Arroquia Martínez, de Jódar"
+          "musica": "A. M. Nuestro Padre Jesús de la Redención, de Córdoba"
         },
         {
           "nombre": "Virgen de los Dolores",
-          "musica": "A. M. Álvarez Quintero, de Utrera"
+          "musica": "A. M. Álvarez Quintero, de Utrera",
+          "capataz": "David Romero"
         }
       ],
       "recorrido": {
@@ -2966,7 +2971,15 @@
           }
         ]
       },
-      "nota": "Bandas y recorrido pendientes de confirmar."
+      "nota": "Capataces, bandas y recorrido pendientes de confirmar.",
+      "contactos": {
+        "instagram": "humildadmarchena",
+        "facebook": "https://www.facebook.com/p/Hermandad-de-la-Humildad-Marchena-100072174261771",
+        "x": "HumildadMarchen",
+        "youtube": "@hermandaddelahumildadmarch5757",
+        "correo": "comunicacionhumildadmarchena@gmail.com",
+        "web": "www.humildadmarchena.es"
+      }
     },
     {
       "id": "dulce-nombre",
@@ -2986,11 +2999,13 @@
       "pasos": [
         {
           "nombre": "Dulce Nombre de Jesús",
-          "musica": "Agrupación Musical Dulce Nombre de Jesús"
+          "musica": "Agrupación Musical Dulce Nombre de Jesús",
+          "capataz": "Samuel González Ramírez"
         },
         {
           "nombre": "Virgen de la Piedad",
-          "musica": "Banda María Santísima de la Esperanza, de Córdoba"
+          "musica": "Banda María Santísima de la Esperanza, de Córdoba",
+          "capataz": "Jesús Osuna Macho"
         }
       ],
       "recorrido": {
@@ -3493,7 +3508,14 @@
           }
         ]
       },
-      "nota": "Bandas y recorrido pendientes de confirmar."
+      "nota": "Capataces, bandas y recorrido pendientes de confirmar.",
+      "contactos": {
+        "instagram": "dulcenombremarchena",
+        "facebook": "dulcenombremarchena",
+        "x": "gjdulcenombre",
+        "correo": "dnj.comunicaciones@gmail.com",
+        "web": "dulcenombremarchena.com"
+      }
     },
     {
       "id": "vera-cruz",
@@ -3835,7 +3857,13 @@
           }
         ]
       },
-      "nota": "Bandas y recorrido pendientes de confirmar."
+      "nota": "Bandas y recorrido pendientes de confirmar.",
+      "contactos": {
+        "instagram": "veracruzmarch",
+        "facebook": "https://www.facebook.com/p/Hermandad-Vera-Cruz-Marchena-100066841554928",
+        "x": "veracruzmarchen",
+        "correo": "info@veracruzmarchena.org"
+      }
     },
     {
       "id": "jesus-nazareno",
@@ -4505,6 +4533,15 @@
             "giro": 15
           }
         ]
+      },
+      "contactos": {
+        "instagram": "grupojovenjesusmarchena",
+        "facebook": "JesusNazarenoMarchena",
+        "x": "gjjesusmarchena",
+        "youtube": "@hermandadjesusnazarenomarc5382",
+        "telefono": "601904220",
+        "correo": "secretaria@jesusnazareno.org",
+        "web": "jesusnazareno.org"
       }
     },
     {
@@ -4820,7 +4857,13 @@
           }
         ]
       },
-      "nota": "Bandas y recorrido pendientes de confirmar."
+      "nota": "Bandas y recorrido pendientes de confirmar.",
+      "contactos": {
+        "instagram": "hdadcristodesanpedro",
+        "facebook": "cristo.desanpedro",
+        "correo": "hdadcristodesanpedro@gmail.com",
+        "web": "www.cristosanpedro.es"
+      }
     },
     {
       "id": "soledad",
@@ -4840,18 +4883,21 @@
       "pasos": [
         {
           "nombre": "Triunfo de la Santa Cruz",
-          "musica": "Cornetas y Tambores Ntra. Sra. de la Merced, de El Viso del Alcor"
+          "musica": "Cornetas y Tambores Ntra. Sra. de la Merced, de El Viso del Alcor",
+          "capataz": "Sergio Bohórquez Baeza"
         },
         {
           "nombre": "Santo Entierro",
-          "musica": "Cornetas y Tambores del Nazareno, de Arahal"
+          "musica": "Cornetas y Tambores del Nazareno, de Arahal",
+          "capataz": "Antonio José Calle Pliego"
         },
         {
           "nombre": "Virgen de la Soledad",
-          "musica": "Banda de Música de la Cruz Roja, de Sevilla"
+          "musica": "Banda de Música de la Cruz Roja, de Sevilla",
+          "capataz": "Alberto López Bermúdez"
         }
       ],
-      "nota": "Bandas y recorrido pendientes de confirmar.\nEn 2026 el paso del Santo Entierro entró hacia las 23:45 y el palio de la Virgen, hacia las 03:00.",
+      "nota": "Capataces, bandas y recorrido pendientes de confirmar.\nEn 2026 el paso del Santo Entierro entró hacia las 23:45 y el palio de la Virgen, hacia las 03:00.",
       "recorrido": {
         "puntos": [
           [
@@ -5427,6 +5473,12 @@
             "giro": -73
           }
         ]
+      },
+      "contactos": {
+        "instagram": "cernicaleros",
+        "facebook": "cernicaleros",
+        "youtube": "@cernicaleros",
+        "correo": "cernicaleros@gmail.com"
       }
     }
   ],
@@ -5551,5 +5603,260 @@
         }
       }
     ]
-  }
+  },
+  "ensayos": [
+    {
+      "id": "ensayo-2027-01-15-2030-humildad-los-dos-pasos",
+      "titulo": "Reunión e igualá",
+      "fecha": "2027-01-15",
+      "hora": "20:30",
+      "hermandad": "humildad",
+      "paso": "Los dos pasos",
+      "lugar": "Capilla de Santa Clara",
+      "nota": "Con el calzado de la salida.",
+      "porConfirmar": true
+    },
+    {
+      "id": "ensayo-2027-01-15-2030-humildad-virgen-de-los-dolores",
+      "titulo": "Primer ensayo",
+      "fecha": "2027-01-15",
+      "hora": "20:30",
+      "hermandad": "humildad",
+      "paso": "Virgen de los Dolores",
+      "lugar": "Capilla de Santa Clara",
+      "porConfirmar": true
+    },
+    {
+      "id": "ensayo-2027-01-22-2030-dulce-nombre-dulce-nombre-de-jesus",
+      "titulo": "Igualá",
+      "fecha": "2027-01-22",
+      "hora": "20:30",
+      "hermandad": "dulce-nombre",
+      "paso": "Dulce Nombre de Jesús",
+      "porConfirmar": true
+    },
+    {
+      "id": "ensayo-2027-01-24-1000-humildad-senor-de-la-humildad",
+      "titulo": "Ensayo",
+      "fecha": "2027-01-24",
+      "hora": "10:00",
+      "hermandad": "humildad",
+      "paso": "Señor de la Humildad",
+      "lugar": "Capilla de Santa Clara",
+      "porConfirmar": true
+    },
+    {
+      "id": "ensayo-2027-01-26-2030-jesus-nazareno-virgen-de-las-lagrimas",
+      "titulo": "Igualá y ensayo (cuadrilla baja)",
+      "fecha": "2027-01-26",
+      "hora": "20:30",
+      "hermandad": "jesus-nazareno",
+      "paso": "Virgen de las Lágrimas",
+      "lugar": "Local de la hermandad, calle Sevilla",
+      "porConfirmar": true
+    },
+    {
+      "id": "ensayo-2027-01-31-1000-humildad-senor-de-la-humildad",
+      "titulo": "Ensayo",
+      "fecha": "2027-01-31",
+      "hora": "10:00",
+      "hermandad": "humildad",
+      "paso": "Señor de la Humildad",
+      "lugar": "Capilla de Santa Clara",
+      "porConfirmar": true
+    },
+    {
+      "id": "ensayo-2027-01-31-1100-humildad-virgen-de-los-dolores",
+      "titulo": "Segundo ensayo",
+      "fecha": "2027-01-31",
+      "hora": "11:00",
+      "hermandad": "humildad",
+      "paso": "Virgen de los Dolores",
+      "lugar": "Capilla de Santa Clara",
+      "porConfirmar": true
+    },
+    {
+      "id": "ensayo-2027-01-31-1100-jesus-nazareno-jesus-nazareno",
+      "titulo": "Igualá",
+      "fecha": "2027-01-31",
+      "hora": "11:00",
+      "hermandad": "jesus-nazareno",
+      "paso": "Jesús Nazareno",
+      "lugar": "Local de la hermandad, calle Sevilla",
+      "porConfirmar": true
+    },
+    {
+      "id": "ensayo-2027-02-03-2030-jesus-nazareno-virgen-de-las-lagrimas",
+      "titulo": "Igualá y ensayo (cuadrilla alta)",
+      "fecha": "2027-02-03",
+      "hora": "20:30",
+      "hermandad": "jesus-nazareno",
+      "paso": "Virgen de las Lágrimas",
+      "lugar": "Local de la hermandad, calle Sevilla",
+      "porConfirmar": true
+    },
+    {
+      "id": "ensayo-2027-02-04-2030-dulce-nombre-dulce-nombre-de-jesus",
+      "titulo": "Primer ensayo",
+      "fecha": "2027-02-04",
+      "hora": "20:30",
+      "hermandad": "dulce-nombre",
+      "paso": "Dulce Nombre de Jesús",
+      "porConfirmar": true
+    },
+    {
+      "id": "ensayo-2027-02-07-1100-dulce-nombre-virgen-de-la-piedad",
+      "titulo": "Igualá",
+      "fecha": "2027-02-07",
+      "hora": "11:00",
+      "hermandad": "dulce-nombre",
+      "paso": "Virgen de la Piedad",
+      "porConfirmar": true
+    },
+    {
+      "id": "ensayo-2027-02-12-1900-jesus-nazareno-san-juan-evangelista",
+      "titulo": "Igualá y primer ensayo",
+      "fecha": "2027-02-12",
+      "hora": "19:00",
+      "hermandad": "jesus-nazareno",
+      "paso": "San Juan Evangelista",
+      "lugar": "Local de la hermandad, calle Sevilla",
+      "porConfirmar": true
+    },
+    {
+      "id": "ensayo-2027-02-13-1730-humildad-senor-de-la-humildad",
+      "titulo": "Ensayo",
+      "fecha": "2027-02-13",
+      "hora": "17:30",
+      "hermandad": "humildad",
+      "paso": "Señor de la Humildad",
+      "lugar": "Capilla de Santa Clara",
+      "porConfirmar": true
+    },
+    {
+      "id": "ensayo-2027-02-14-1030-dulce-nombre-dulce-nombre-de-jesus",
+      "titulo": "Segundo ensayo",
+      "fecha": "2027-02-14",
+      "hora": "10:30",
+      "hermandad": "dulce-nombre",
+      "paso": "Dulce Nombre de Jesús",
+      "porConfirmar": true
+    },
+    {
+      "id": "ensayo-2027-02-14-1030-dulce-nombre-virgen-de-la-piedad",
+      "titulo": "Primer ensayo",
+      "fecha": "2027-02-14",
+      "hora": "10:30",
+      "hermandad": "dulce-nombre",
+      "paso": "Virgen de la Piedad",
+      "porConfirmar": true
+    },
+    {
+      "id": "ensayo-2027-02-14-1100-jesus-nazareno-jesus-nazareno",
+      "titulo": "Primer ensayo",
+      "fecha": "2027-02-14",
+      "hora": "11:00",
+      "hermandad": "jesus-nazareno",
+      "paso": "Jesús Nazareno",
+      "lugar": "Local de la hermandad, calle Sevilla",
+      "porConfirmar": true
+    },
+    {
+      "id": "ensayo-2027-02-17-2030-jesus-nazareno-virgen-de-las-lagrimas",
+      "titulo": "Segundo ensayo (las dos cuadrillas)",
+      "fecha": "2027-02-17",
+      "hora": "20:30",
+      "hermandad": "jesus-nazareno",
+      "paso": "Virgen de las Lágrimas",
+      "lugar": "Local de la hermandad, calle Sevilla",
+      "porConfirmar": true
+    },
+    {
+      "id": "ensayo-2027-02-27-1030-jesus-nazareno-san-juan-evangelista",
+      "titulo": "Segundo ensayo",
+      "fecha": "2027-02-27",
+      "hora": "10:30",
+      "hermandad": "jesus-nazareno",
+      "paso": "San Juan Evangelista",
+      "lugar": "Local de la hermandad, calle Sevilla",
+      "porConfirmar": true
+    },
+    {
+      "id": "ensayo-2027-03-03-2030-jesus-nazareno-virgen-de-las-lagrimas",
+      "titulo": "Último ensayo (las dos cuadrillas)",
+      "fecha": "2027-03-03",
+      "hora": "20:30",
+      "hermandad": "jesus-nazareno",
+      "paso": "Virgen de las Lágrimas",
+      "lugar": "Local de la hermandad, calle Sevilla",
+      "porConfirmar": true
+    },
+    {
+      "id": "ensayo-2027-03-04-2030-dulce-nombre-dulce-nombre-de-jesus",
+      "titulo": "Fecha de reserva",
+      "fecha": "2027-03-04",
+      "hora": "20:30",
+      "hermandad": "dulce-nombre",
+      "paso": "Dulce Nombre de Jesús",
+      "porConfirmar": true
+    },
+    {
+      "id": "ensayo-2027-03-06-1800-jesus-nazareno-jesus-nazareno",
+      "titulo": "Segundo ensayo",
+      "fecha": "2027-03-06",
+      "hora": "18:00",
+      "hermandad": "jesus-nazareno",
+      "paso": "Jesús Nazareno",
+      "lugar": "Local de la hermandad, calle Sevilla",
+      "porConfirmar": true
+    },
+    {
+      "id": "ensayo-2027-03-06-2000-dulce-nombre-virgen-de-la-piedad",
+      "titulo": "Segundo ensayo",
+      "fecha": "2027-03-06",
+      "hora": "20:00",
+      "hermandad": "dulce-nombre",
+      "paso": "Virgen de la Piedad",
+      "porConfirmar": true
+    },
+    {
+      "id": "ensayo-2027-03-10-2030-jesus-nazareno-virgen-de-las-lagrimas",
+      "titulo": "Fecha de reserva",
+      "fecha": "2027-03-10",
+      "hora": "20:30",
+      "hermandad": "jesus-nazareno",
+      "paso": "Virgen de las Lágrimas",
+      "lugar": "Local de la hermandad, calle Sevilla",
+      "porConfirmar": true
+    },
+    {
+      "id": "ensayo-2027-03-13-1030-jesus-nazareno-san-juan-evangelista",
+      "titulo": "Igualá de promesa y primer ensayo de promesa",
+      "fecha": "2027-03-13",
+      "hora": "10:30",
+      "hermandad": "jesus-nazareno",
+      "paso": "San Juan Evangelista",
+      "lugar": "Local de la hermandad, calle Sevilla",
+      "porConfirmar": true
+    },
+    {
+      "id": "ensayo-2027-03-13-1800-jesus-nazareno-jesus-nazareno",
+      "titulo": "Igualá de promesa y mudá",
+      "fecha": "2027-03-13",
+      "hora": "18:00",
+      "hermandad": "jesus-nazareno",
+      "paso": "Jesús Nazareno",
+      "lugar": "Local de la hermandad, calle Sevilla",
+      "porConfirmar": true
+    },
+    {
+      "id": "ensayo-2027-03-13-2000-dulce-nombre-dulce-nombre-de-jesus",
+      "titulo": "Mudá",
+      "fecha": "2027-03-13",
+      "hora": "20:00",
+      "hermandad": "dulce-nombre",
+      "paso": "Dulce Nombre de Jesús",
+      "porConfirmar": true
+    }
+  ]
 }
