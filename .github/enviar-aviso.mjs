@@ -14,7 +14,12 @@ import { readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 
 export const TEMA = 'todos';
-export const CANAL_ANDROID = 'avisos';
+/** Canal con el sonido de la app (desde la 1.2.0). En las anteriores no existe y suena el normal. */
+export const CANAL_ANDROID = 'avisos2';
+/** Dibujo que acompaña al aviso si no lleva foto. */
+export const IMAGEN = 'https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/icono-aviso.png';
+/** El mismo sonido en iPhone. */
+export const SONIDO_IPHONE = 'aviso.wav';
 const ALCANCE = 'https://www.googleapis.com/auth/firebase.messaging';
 const URL_TOKEN = 'https://oauth2.googleapis.com/token';
 
@@ -26,17 +31,25 @@ export function leerAviso(texto) {
   const titulo = typeof a.titulo === 'string' ? a.titulo.trim() : '';
   const cuerpo = typeof a.texto === 'string' ? a.texto.trim() : '';
   if (!titulo || !cuerpo) throw new Error('aviso.json no tiene título y texto.');
-  return { id: String(a.id ?? ''), titulo: titulo.slice(0, 60), texto: cuerpo.slice(0, 200) };
+  const aviso = { id: String(a.id ?? ''), titulo: titulo.slice(0, 60), texto: cuerpo.slice(0, 200) };
+  // Qué se abre al tocarlo (lo pone el panel al publicar).
+  for (const k of ['abrir', 'elemento', 'commit']) if (typeof a[k] === 'string' && a[k]) aviso[k] = a[k];
+  if (typeof a.imagen === 'string' && a.imagen.startsWith('https://')) aviso.imagen = a.imagen;
+  return aviso;
 }
 
 /** Mensaje para la API v1 de Firebase Cloud Messaging. */
 export function mensajeFcm(aviso) {
+  const { id, abrir, elemento, commit } = aviso;
+  // Firebase solo admite textos en «data».
+  const data = Object.fromEntries(Object.entries({ tipo: 'aviso', id, abrir, elemento, commit }).filter(([, v]) => v !== undefined));
   return {
     message: {
       topic: TEMA,
-      notification: { title: aviso.titulo, body: aviso.texto },
-      android: { priority: 'HIGH', notification: { channel_id: CANAL_ANDROID } },
-      data: { tipo: 'aviso', id: aviso.id },
+      notification: { title: aviso.titulo, body: aviso.texto, image: aviso.imagen ?? IMAGEN },
+      android: { priority: 'HIGH', notification: { channel_id: CANAL_ANDROID, sound: 'aviso' } },
+      apns: { headers: { 'apns-priority': '10' }, payload: { aps: { sound: SONIDO_IPHONE } } },
+      data,
     },
   };
 }
