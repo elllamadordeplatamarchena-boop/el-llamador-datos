@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-27",
+  "actualizado": "2027-01-01",
   "noticias": [
     {
       "id": "noticias-mxm3td6g",
@@ -15,6 +15,24 @@
       "titular": "Javier González Labrador, designado pregonero juvenil",
       "texto": "La Tertulia Cofrade El Llamador de Plata designa a Javier González Labrador como Pregonero Juvenil 2027",
       "imagen": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/fotos/20261213-181737-835951304-1359001842721178-6609589303969.jpg"
+    },
+    {
+      "id": "cofrade-2027-rocio-almonte",
+      "titular": "El Rocío de Marchena peregrina a Almonte el 9 de enero",
+      "texto": "La Hermandad del Rocío de Marchena peregrina el sábado 9 de enero a Almonte, ante la Virgen del Rocío. Es la primera vez que lo hace como hermandad filial, la número 129.\n\nEl acto es a las 19:30 en la parroquia de Nuestra Señora de la Asunción de Almonte. La hora de salida desde Marchena está por confirmar.",
+      "fecha": "2027-01-01"
+    },
+    {
+      "id": "cofrade-2027-san-sebastian-noticia",
+      "titular": "San Sebastián saldrá el 20 de enero con la banda de la Palma",
+      "texto": "La Banda de Cornetas y Tambores María Santísima de la Palma ha anunciado que acompañará a San Sebastián Mártir, patrón de Marchena, el miércoles 20 de enero.\n\nLa hora y el recorrido de 2027 están por confirmar. En 2026 salió a las 17:00 de la parroquia de San Sebastián.",
+      "fecha": "2027-01-01"
+    },
+    {
+      "id": "cofrade-2027-escuela-saetas",
+      "titular": "La Escuela de Saetas abre la inscripción el 16 de enero",
+      "texto": "La Escuela de Saetas Señor de la Humildad abre la inscripción de su XXXVII curso el sábado 16 de enero, a las 17:30. El plazo termina el 30 de enero.\n\nLa inscripción se hace en persona en la capilla de Santa Clara, en su horario de visitas, de 18:30 a 21:00.",
+      "fecha": "2027-01-01"
     }
   ],
   "agenda": [
@@ -1938,6 +1956,40 @@
       "hermandad": "soledad",
       "salida": true,
       "porConfirmar": true
+    },
+    {
+      "id": "cofrade-2027-san-sebastian",
+      "titulo": "San Sebastián, patrón de Marchena",
+      "fecha": "2027-01-20",
+      "hora": "17:00",
+      "lugar": "Parroquia de San Sebastián",
+      "descripcion": "Con la Banda de Cornetas y Tambores María Santísima de la Palma.\nLa hora es la de 2026; la de 2027 está por confirmar.",
+      "colores": [
+        "#9A9388"
+      ],
+      "porConfirmar": true
+    },
+    {
+      "id": "cofrade-2027-certamen-borriquita",
+      "titulo": "Certamen de Bandas Memorial Sergio Rodríguez",
+      "fecha": "2027-02-21",
+      "hora": "12:30",
+      "lugar": "Patio de San Agustín",
+      "descripcion": "Fecha aproximada: la de 2027 todavía no se ha anunciado.\nLo organiza la Borriquita. En 2024 y 2025 fue el segundo domingo de Cuaresma; en 2026, el 15 de febrero.",
+      "hermandad": "borriquita",
+      "porConfirmar": true
+    },
+    {
+      "id": "cofrade-2027-certamen-dulce-nombre",
+      "titulo": "Certamen de Bandas de la Agrupación Dulce Nombre",
+      "fecha": "2027-02-27",
+      "hora": "13:00",
+      "lugar": "Auditorio Pepe Marchena",
+      "descripcion": "Fecha aproximada: la de 2027 todavía no se ha anunciado.\nEn 2026 fue el 7 de marzo, tercer sábado de Cuaresma.",
+      "colores": [
+        "#9A9388"
+      ],
+      "porConfirmar": true
     }
   ],
   "galeria": [
@@ -2140,7 +2192,8 @@
             "caja": [
               62,
               -26
-            ]
+            ],
+            "sigue": "Padre Marchena, San Francisco, Rojas Marcos, San Sebastián, Orgaz, Santa Clara, Menéndez Pelayo"
           },
           {
             "hora": "14:30",
@@ -2496,7 +2549,8 @@
             "caja": [
               62,
               -26
-            ]
+            ],
+            "sigue": "Pasaje Sergio Rodríguez Herrera, Sevilla, Cruz"
           },
           {
             "hora": "18:00",
@@ -2508,7 +2562,8 @@
             "caja": [
               62,
               -26
-            ]
+            ],
+            "sigue": "Méndez Núñez"
           },
           {
             "hora": "19:00",
@@ -2520,7 +2575,8 @@
             "caja": [
               62,
               -26
-            ]
+            ],
+            "sigue": "Sevilla, Santa Clara, San Pedro, San Sebastián, Orgaz"
           },
           {
             "hora": "20:00",
@@ -2532,7 +2588,8 @@
             "caja": [
               62,
               -26
-            ]
+            ],
+            "sigue": "Santa Clara, Sevilla"
           },
           {
             "hora": "21:00",
@@ -2544,7 +2601,8 @@
             "caja": [
               -198,
               44
-            ]
+            ],
+            "sigue": "Pasaje Sergio Rodríguez Herrera"
           }
         ],
         "calles": [
@@ -2897,7 +2955,8 @@
             "caja": [
               62,
               -26
-            ]
+            ],
+            "sigue": "Niño de Marchena"
           },
           {
             "hora": "21:00",
@@ -2909,7 +2968,8 @@
             "caja": [
               62,
               -26
-            ]
+            ],
+            "sigue": "San Sebastián, Rojas Marcos, San Francisco"
           },
           {
             "hora": "22:00",
@@ -2921,7 +2981,8 @@
             "caja": [
               -214,
               -10
-            ]
+            ],
+            "sigue": "Carrera, Las Torres"
           },
           {
             "hora": "23:00",
@@ -2933,7 +2994,8 @@
             "caja": [
               -145,
               54
-            ]
+            ],
+            "sigue": "San Sebastián, Menéndez Pelayo, Santa Clara"
           }
         ],
         "calles": [
@@ -3406,7 +3468,8 @@
             "caja": [
               -259,
               -95
-            ]
+            ],
+            "sigue": "Orgaz, Santa Clara"
           },
           {
             "hora": "20:00",
@@ -3418,7 +3481,8 @@
             "caja": [
               62,
               -26
-            ]
+            ],
+            "sigue": "Niño de Marchena, San Sebastián"
           },
           {
             "hora": "21:00",
@@ -3430,7 +3494,8 @@
             "caja": [
               85,
               -26
-            ]
+            ],
+            "sigue": "Mina, Las Torres, Carrera, Carlos Amigo Vallejo, Sastre, Cristóbal de Morales"
           },
           {
             "hora": "22:00",
@@ -3442,7 +3507,8 @@
             "caja": [
               -270,
               44
-            ]
+            ],
+            "sigue": "Padre Marchena, San Francisco, Rojas Marcos, San Pedro"
           },
           {
             "hora": "23:00",
@@ -3454,7 +3520,8 @@
             "caja": [
               -174,
               60
-            ]
+            ],
+            "sigue": "Santa Clara, Menéndez Pelayo"
           }
         ],
         "calles": [
@@ -3783,7 +3850,8 @@
             "caja": [
               -239,
               31
-            ]
+            ],
+            "sigue": "Rojas Marcos, Las Torres, Carrera"
           },
           {
             "hora": "23:00",
@@ -3795,7 +3863,8 @@
             "caja": [
               -124,
               54
-            ]
+            ],
+            "sigue": "San Francisco, Padre Marchena, Cristóbal de Morales, San Juan, Dr. Diego Sánchez"
           },
           {
             "hora": "00:00",
@@ -3807,7 +3876,8 @@
             "caja": [
               -255,
               -43
-            ]
+            ],
+            "sigue": "Sastre, Padre Marchena"
           },
           {
             "hora": "01:00",
@@ -3819,7 +3889,8 @@
             "caja": [
               -98,
               60
-            ]
+            ],
+            "sigue": "San Francisco"
           }
         ],
         "calles": [
@@ -4396,7 +4467,8 @@
             "caja": [
               54,
               31
-            ]
+            ],
+            "sigue": "Padre Alvarado"
           },
           {
             "hora": "07:00",
@@ -4408,7 +4480,8 @@
             "caja": [
               -204,
               -10
-            ]
+            ],
+            "sigue": "Padre Alvarado, Rojas Marcos"
           },
           {
             "hora": "08:00",
@@ -4420,7 +4493,8 @@
             "caja": [
               -214,
               -10
-            ]
+            ],
+            "sigue": "Padre Marchena, Cristóbal de Morales, San Juan, Dr. Diego Sánchez"
           },
           {
             "hora": "09:00",
@@ -4432,7 +4506,8 @@
             "caja": [
               -255,
               -43
-            ]
+            ],
+            "sigue": "Cristóbal de Morales, Ducal"
           },
           {
             "hora": "10:00",
@@ -4444,7 +4519,8 @@
             "caja": [
               62,
               -26
-            ]
+            ],
+            "sigue": "Carrera, Las Torres"
           },
           {
             "hora": "11:00",
@@ -4456,7 +4532,8 @@
             "caja": [
               62,
               -26
-            ]
+            ],
+            "sigue": "San Sebastián"
           },
           {
             "hora": "12:00",
@@ -4468,7 +4545,8 @@
             "caja": [
               62,
               -26
-            ]
+            ],
+            "sigue": "Niño de Marchena, Santa Clara"
           },
           {
             "hora": "13:00",
@@ -4480,7 +4558,8 @@
             "caja": [
               54,
               31
-            ]
+            ],
+            "sigue": "Sevilla"
           }
         ],
         "calles": [
@@ -4767,7 +4846,8 @@
             "caja": [
               -217,
               54
-            ]
+            ],
+            "sigue": "Rojas Marcos, San Francisco"
           },
           {
             "hora": "21:00",
@@ -4779,7 +4859,8 @@
             "caja": [
               -214,
               -10
-            ]
+            ],
+            "sigue": "Carrera, Las Torres"
           },
           {
             "hora": "22:00",
@@ -4791,7 +4872,8 @@
             "caja": [
               62,
               -26
-            ]
+            ],
+            "sigue": "San Pedro, Santa Clara, Orgaz"
           },
           {
             "hora": "23:00",
@@ -4803,7 +4885,8 @@
             "caja": [
               62,
               -26
-            ]
+            ],
+            "sigue": "San Sebastián, Rojas Marcos"
           }
         ],
         "calles": [
@@ -5344,7 +5427,8 @@
             "caja": [
               62,
               -26
-            ]
+            ],
+            "sigue": "Dr. Diego Sánchez"
           },
           {
             "hora": "19:00",
@@ -5356,7 +5440,8 @@
             "caja": [
               -145,
               82
-            ]
+            ],
+            "sigue": "San Juan, Cristóbal de Morales, Padre Marchena, San Francisco"
           },
           {
             "hora": "20:00",
@@ -5368,7 +5453,8 @@
             "caja": [
               -158,
               44
-            ]
+            ],
+            "sigue": "Rojas Marcos, San Sebastián, Orgaz, Santa Clara, San Pedro"
           },
           {
             "hora": "21:00",
@@ -5380,7 +5466,8 @@
             "caja": [
               -187,
               43
-            ]
+            ],
+            "sigue": "Las Torres, Carrera, San Francisco, Padre Marchena"
           },
           {
             "hora": "22:00",
@@ -5392,7 +5479,8 @@
             "caja": [
               -196,
               54
-            ]
+            ],
+            "sigue": "Sastre, Cristóbal de Morales, Ducal"
           },
           {
             "hora": "23:15",
@@ -5404,7 +5492,8 @@
             "caja": [
               62,
               -26
-            ]
+            ],
+            "sigue": "Dr. Diego Sánchez"
           }
         ],
         "calles": [
