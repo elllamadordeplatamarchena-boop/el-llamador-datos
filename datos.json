@@ -5585,6 +5585,7 @@
       {
         "id": "anuncio-terranex",
         "nombre": "TerraNex Agroservicios",
+        "queEs": "Servicios agrícolas",
         "imagen": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/publicidad/terranex.jpg",
         "desde": "2026-12-26",
         "hasta": "2027-03-28",
@@ -5599,6 +5600,7 @@
       {
         "id": "anuncio-casa-manolo",
         "nombre": "Casa Manolo",
+        "queEs": "Restaurante",
         "imagen": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/publicidad/casa-manolo.jpg",
         "desde": "2026-12-27",
         "hasta": "2027-03-28",
@@ -5625,6 +5627,7 @@
       {
         "id": "anuncio-casa-carrillo",
         "nombre": "Casa Carrillo",
+        "queEs": "Restaurante",
         "imagen": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/publicidad/casa-carrillo.jpg",
         "desde": "2026-12-27",
         "hasta": "2027-03-28",
@@ -5650,6 +5653,7 @@
       {
         "id": "anuncio-gmhotel",
         "nombre": "GMhotel",
+        "queEs": "Hotel",
         "imagen": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/publicidad/gmhotel-azul.jpg",
         "desde": "2026-12-27",
         "hasta": "2027-03-28",
@@ -5675,6 +5679,7 @@
       {
         "id": "anuncio-taberna-el-llamador",
         "nombre": "Taberna El Llamador",
+        "queEs": "Taberna cofrade",
         "imagen": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/publicidad/taberna-el-llamador-3.jpg",
         "desde": "2026-12-27",
         "hasta": "2027-03-28",
