@@ -1,8 +1,7 @@
 {
-  "id": "my67abek-dq42ub",
-  "titulo": "Foto nueva en la galería",
-  "texto": "Entra en la Galería para verla",
-  "enviado": "2026-12-27 19:47",
-  "abrir": "galeria",
-  "imagen": "https://raw.githubusercontent.com/elllamadordeplatamarchena-boop/el-llamador-datos/main/fotos/20261227-pared-taberna.jpg"
+  "id": "probadores-20270102",
+  "titulo": "¿Nos ayudas a probar la app?",
+  "texto": "Hola, mira la Agenda de 2027 (por confirmar). ¿Ves un error en horarios o datos? Díselo al Sr. Carmona Gutiérrez, por audio o escrito, y él avisa al desarrollador. Y opina en Google Play. ¡Gracias!",
+  "enviado": "2027-01-02 12:00",
+  "abrir": "agenda"
 }
